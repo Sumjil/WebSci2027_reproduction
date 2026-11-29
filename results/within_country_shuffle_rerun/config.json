@@ -1,0 +1,51 @@
+{
+  "n_permutations": 200,
+  "master_seed": 20260907,
+  "train_window_months": 20,
+  "ipc_period_months": 4,
+  "monthly_data_start": "2020-02-01",
+  "ar_features": [
+    "ipc_lag_1",
+    "ipc_persistence_2yr",
+    "spatial_lag",
+    "ipc_period",
+    "ipc_country"
+  ],
+  "news_features": [
+    "conflict_relative_coverage",
+    "displacement_relative_coverage",
+    "economic_relative_coverage",
+    "food_security_relative_coverage",
+    "governance_relative_coverage",
+    "health_relative_coverage",
+    "humanitarian_relative_coverage",
+    "weather_relative_coverage",
+    "other_relative_coverage",
+    "conflict_zscore",
+    "displacement_zscore",
+    "economic_zscore",
+    "food_security_zscore",
+    "governance_zscore",
+    "health_zscore",
+    "humanitarian_zscore",
+    "weather_zscore",
+    "other_zscore"
+  ],
+  "catboost_params": {
+    "iterations": 1000,
+    "depth": 6,
+    "learning_rate": 0.03,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "task_type": "CPU",
+    "random_seed": 42,
+    "verbose": 0
+  },
+  "shuffle_unit": "complete 18-dimensional news vector",
+  "shuffle_scope": "within ipc_country and ipc_period_start, separately within train and test",
+  "target_shuffled": false,
+  "ar_features_shuffled": false,
+  "temporal_alignment_preserved": true,
+  "country_alignment_preserved": true,
+  "district_alignment_randomized": true
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+catboost_info/
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+*_checkpoint.csv
+00_Setup_Project.ipynb

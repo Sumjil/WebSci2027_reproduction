@@ -1,0 +1,5 @@
+sample,observations,districts,countries
+Full modelling dataset,3245,353,18
+Held-out sample,2148,353,18
+Prior non-crisis,1590,296,17
+Prior crisis,558,148,9

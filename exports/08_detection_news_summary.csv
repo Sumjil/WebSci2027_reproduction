@@ -1,0 +1,5 @@
+category,count,mean,median
+Both detected,13,228.30769230769232,193.0
+Both missed,146,4761.198630136986,829.0
+Harmed,4,2348.5,2518.0
+Rescued,13,745.4615384615385,500.0
