@@ -1,0 +1,104 @@
+district_id,prauc_ar,prauc_combined,delta_prauc,volatility,onset_chronic_count,n_obs,mean_articles_month
+"Agrofisheries, Binga, Matabeleland North, Zimbabwe",0.3333333333333333,0.25,-0.08333333333333331,0.6666666666666666,1,4,78.85714285714286
+"Beitbridge South Western Lowveld Communal, Beitbridge Rural, Matabeleland South, Zimbabwe",0.5333333333333333,0.4777777777777778,-0.055555555555555525,0.5,3,5,169.75862068965517
+"Beitbridge South Western Lowveld Communal, Gwanda Rural, Matabeleland South, Zimbabwe",0.6388888888888888,0.8055555555555556,0.16666666666666674,0.6666666666666666,3,4,91.0
+"Benue river sugar cane, rice, and sugar estate labor, Lamurde, Adamawa, Nigeria",0.5,0.5,0.0,0.5,1,5,205.08333333333334
+"Bikita-Zaka Highlands Communal, Bikita, Masvingo, Zimbabwe",0.3333333333333333,0.25,-0.08333333333333331,1.0,1,4,142.17241379310346
+"Bikita-Zaka Highlands Communal, Masvingo Rural, Masvingo, Zimbabwe",0.5,0.5,0.0,0.3333333333333333,1,4,142.17241379310346
+"Bikita-Zaka Highlands Communal, Zaka, Masvingo, Zimbabwe",0.3333333333333333,0.25,-0.08333333333333331,1.0,1,4,142.17241379310346
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Bauchi, Nigeria",0.2,0.25,0.04999999999999999,0.5,1,5,523.3125
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fika, Yobe, Nigeria",1.0,1.0,0.0,0.75,2,5,535.3958333333334
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fune, Yobe, Nigeria",1.0,1.0,0.0,0.75,2,5,701.8333333333334
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jakusko, Yobe, Nigeria",1.0,0.8333333333333333,-0.16666666666666674,0.75,2,5,523.625
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Kaga, Borno, Nigeria",0.7555555555555555,0.5333333333333333,-0.2222222222222222,1.0,3,5,524.3333333333334
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Konduga, Borno, Nigeria",0.2,0.2,0.0,0.75,1,5,580.3541666666666
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Kukawa, Borno, Nigeria",1.0,1.0,0.0,0.75,3,5,523.4166666666666
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Monguno, Borno, Nigeria",0.2,0.2,0.0,0.75,1,5,523.3541666666666
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Nangere, Yobe, Nigeria",1.0,1.0,0.0,0.75,2,5,524.6666666666666
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Tarmuwa, Yobe, Nigeria",1.0,1.0,0.0,0.75,2,5,523.4791666666666
+"Cassava dominant with maize, yams, and tree-crops, Benue, Nigeria",0.3333333333333333,0.25,-0.08333333333333331,0.5,1,5,204.95833333333334
+"Central Irrigated Schemes, Halfa Aj Jadeedah, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Central Irrigated Schemes, Reifi Nahr Atbara, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.75
+"Central and Northern Semi Intensive Farming, Buhera, Manicaland, Zimbabwe",0.41666666666666663,0.41666666666666663,0.0,0.3333333333333333,2,4,84.20689655172414
+"Central and Northern Semi Intensive Farming, Gutu, Masvingo, Zimbabwe",0.25,0.25,0.0,0.6666666666666666,1,4,128.79310344827587
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Bauchi, Nigeria",0.2,0.25,0.04999999999999999,0.5,1,5,523.2916666666666
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Kaduna, Nigeria",0.95,1.0,0.050000000000000044,0.25,4,5,201.29166666666666
+"Central yams and maize belt, with cassava, rice, and soybeans, Kaduna, Nigeria",1.0,0.8333333333333333,-0.16666666666666674,1.0,2,5,201.29166666666666
+"Cereal and Low Cotton Communal, Binga, Matabeleland North, Zimbabwe",0.5,1.0,0.5,0.3333333333333333,2,4,78.85714285714286
+"Cheringoma and Muanza Maize and Cassava, Cheringoma, Sofala, Mozambique",0.5,0.25,-0.25,0.25,1,5,834.1875
+"Cheringoma and Muanza Maize and Cassava, Muanza, Sofala, Mozambique",0.3333333333333333,0.2,-0.1333333333333333,0.25,1,5,834.1875
+"Cowpea Belt Agropastoral, Hobyo, Mudug, Somalia",0.3333333333333333,0.3333333333333333,0.0,0.3333333333333333,1,4,1205.9583333333333
+"Eastern Agropastoral Sorghum, Halfa Aj Jadeedah, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Eastern Agropastoral Sorghum, Madeinat Kassala, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Eastern Agropastoral Sorghum, Reifi Gharb Kassala, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Eastern Agropastoral Sorghum, Reifi Nahr Atbara, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.75
+"Eastern Kalahari Sandveld Communal, Kwekwe Rural, Midlands, Zimbabwe",1.0,0.95,-0.050000000000000044,0.75,4,5,2441.777777777778
+"Eastern Pastoral Zone, Balambala, Garissa Township, Garissa, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.0833333333333
+"Eastern Pastoral Zone, Galbet, Garissa Township, Garissa, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.0833333333333
+"Eastern Pastoral Zone, Iftin, Garissa Township, Garissa, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.125
+"Eastern Pastoral Zone, Sankuri, Garissa Township, Garissa, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.2708333333333
+"Eastern Pastoral Zone, Waberi, Garissa Township, Garissa, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.1458333333333
+"Enderta, Southeast Tigray, Tigray, Ethiopia",1.0,0.5,-0.5,1.0,1,2,1249.9791666666667
+"Ginger and turmeric with maize, sorghum, yams, and acha (Digitaria), Kaduna, Nigeria",1.0,1.0,0.0,0.75,2,5,29360.041666666668
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Plateau, Nigeria",1.0,1.0,0.0,0.75,2,5,29219.541666666668
+"Highveld Prime Cereal and Cash Crop Resettlement, Bindura Rural, Mashonaland Central, Zimbabwe",0.5,1.0,0.5,0.3333333333333333,1,4,82.65517241379311
+"Highveld Prime Cereal and Cash Crop Resettlement, Chegutu Rural, Mashonaland West, Zimbabwe",0.5,1.0,0.5,0.3333333333333333,1,4,108.86206896551724
+"Highveld Prime Communal, Chegutu Rural, Mashonaland West, Zimbabwe",0.5,1.0,0.5,0.3333333333333333,1,4,79.07142857142857
+"Irrigated Commercial Sugar and Fruit Farming, Chiredzi Rural, Masvingo, Zimbabwe",0.3333333333333333,0.25,-0.08333333333333331,0.6666666666666666,1,4,80.51724137931035
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Sandamu, Katsina, Nigeria",0.8055555555555556,0.5888888888888889,-0.21666666666666667,0.25,3,5,161.25
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Dandume, Katsina, Nigeria",1.0,1.0,0.0,0.75,2,5,171.22916666666666
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Funtua, Katsina, Nigeria",0.5888888888888889,0.5333333333333333,-0.05555555555555558,0.5,3,5,184.375
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kafur, Katsina, Nigeria",0.4777777777777778,0.5333333333333333,0.055555555555555525,0.5,3,5,169.0625
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kankara, Katsina, Nigeria",0.8875,0.8875,0.0,1.0,4,5,167.83333333333334
+"Lusulu, Lupane and Southern Gokwe Mixed Agriculture, Binga, Matabeleland North, Zimbabwe",1.0,1.0,0.0,0.3333333333333333,1,4,89.39285714285714
+"Lusulu, Lupane and Southern Gokwe Mixed Agriculture, Kwekwe Rural, Midlands, Zimbabwe",0.5,0.5,0.0,0.25,1,5,2449.972222222222
+"Mandera Riverine Zone, Township, Mandera East, Mandera, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.2291666666667
+"Marsabit Marginal Mixed Farming Zone, Marsabit Central, Saku, Marsabit, Kenya",0.7,0.7,0.0,0.25,3,5,97.72916666666667
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Benue, Nigeria",0.3333333333333333,0.25,-0.08333333333333331,0.5,1,5,477.3541666666667
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Demsa, Adamawa, Nigeria",0.5,0.3333333333333333,-0.16666666666666669,0.5,1,5,480.3125
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Fufore, Adamawa, Nigeria",0.25,0.3333333333333333,0.08333333333333331,0.5,1,5,492.875
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Gombi, Adamawa, Nigeria",0.3333333333333333,0.25,-0.08333333333333331,0.5,1,5,577.9375
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Guyuk, Adamawa, Nigeria",0.5,0.3333333333333333,-0.16666666666666669,0.5,1,5,477.6666666666667
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Numan, Adamawa, Nigeria",1.0,1.0,0.0,0.75,2,5,477.6875
+"North-Central Coastal Fishing, Palma, Cabo Delgado, Mozambique",1.0,0.3333333333333333,-0.6666666666666667,0.5,1,5,118.27083333333333
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Chibok, Borno, Nigeria",0.5833333333333333,1.0,0.41666666666666674,0.75,2,5,109.9375
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Damboa, Borno, Nigeria",0.95,0.8041666666666667,-0.14583333333333326,0.75,4,5,304.0208333333333
+"North-east sahelian: millet, sesame, cowpeas, and livestock, Bauchi, Nigeria",0.2,0.25,0.04999999999999999,0.5,1,5,523.2916666666666
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kaduna, Nigeria",0.5,0.3333333333333333,-0.16666666666666669,0.5,1,5,201.29166666666666
+"Northeastern Agropastoral Zone, Moyale Township, Moyale, Marsabit, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.2083333333333
+"Northeastern Highland Forest, Palma, Cabo Delgado, Mozambique",1.0,0.3333333333333333,-0.6666666666666667,0.5,1,5,118.27083333333333
+"Northeastern Pastoral Zone, Township, Wajir East, Wajir, Kenya",0.7,0.5333333333333333,-0.16666666666666663,0.25,3,5,371.4375
+"Northern Cattle and Cereal Farming, Gutu, Masvingo, Zimbabwe",0.3333333333333333,1.0,0.6666666666666667,0.3333333333333333,1,4,128.79310344827587
+"Northern Cattle and Cereal Farming, Kwekwe Rural, Midlands, Zimbabwe",0.5,0.25,-0.25,0.25,1,5,2441.777777777778
+"Northern Pastoral Zone, Waso, Samburu East, Samburu, Kenya",0.7,0.325,-0.37499999999999994,0.25,2,5,15710.583333333334
+"Northern Riverine Small-scale Cultivation, Halfa Aj Jadeedah, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Northern Riverine Small-scale Cultivation, Reifi Nahr Atbara, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.75
+"Northwestern Pastoral Zone, Lodwa Township, Turkana Central, Turkana, Kenya",0.8041666666666667,0.6791666666666667,-0.125,0.5,4,5,381.3541666666667
+"Sokoto millet, cowpeas, groundnuts, and livestock, Kaura-Namoda, Zamfara, Nigeria",0.3333333333333333,0.3333333333333333,0.0,0.75,1,5,190.22916666666666
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bakura, Zamfara, Nigeria",1.0,1.0,0.0,0.75,2,5,121.66666666666667
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bungudu, Zamfara, Nigeria",0.41666666666666663,0.5,0.08333333333333337,0.5,2,5,118.70833333333333
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bursari, Yobe, Nigeria",1.0,1.0,0.0,0.75,2,5,109.125
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kaura-Namoda, Zamfara, Nigeria",0.3333333333333333,0.3333333333333333,0.0,0.75,1,5,283.9166666666667
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbe, Sokoto, Nigeria",1.0,0.8333333333333333,-0.16666666666666674,0.75,2,5,94.3125
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kware, Sokoto, Nigeria",0.5,0.2,-0.3,0.5,1,5,94.70833333333333
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Talata Mafara, Zamfara, Nigeria",0.5,0.2,-0.3,0.75,1,5,94.8125
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tambuwal, Sokoto, Nigeria",0.5,1.0,0.5,0.75,1,5,127.64583333333333
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tsafe, Zamfara, Nigeria",1.0,1.0,0.0,0.75,2,5,98.58333333333333
+"Southeast Rainfed Semi-mechanized Agriculture, Reifi Wad Elhilaiw, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Southeastern Marginal Mixed Farming Zone, Kitui Central, Kitui, Kenya",1.0,0.3333333333333333,-0.6666666666666667,0.75,1,5,149.5625
+"Southern Cattle and Cereal Farming, Beitbridge Rural, Matabeleland South, Zimbabwe",0.3666666666666667,0.3666666666666667,0.0,0.5,2,5,170.0
+"Southern Cattle and Cereal Farming, Bubi, Matabeleland North, Zimbabwe",0.41666666666666663,0.41666666666666663,0.0,0.6666666666666666,2,4,75.07407407407408
+"Southern Cattle and Cereal Farming, Chiredzi Rural, Masvingo, Zimbabwe",0.41666666666666663,0.41666666666666663,0.0,0.6666666666666666,2,4,80.75862068965517
+"Southern Cattle and Cereal Farming, Gwanda Rural, Matabeleland South, Zimbabwe",0.41666666666666663,0.5833333333333333,0.16666666666666663,0.6666666666666666,2,4,78.17241379310344
+"Southern Highland Cattle and Mixed Cropping, Magude, Maputo, Mozambique",0.2,0.25,0.04999999999999999,0.25,1,5,240.3125
+"Southern Riverine Small/Medium-scale Cultivation, Madeinat Kassala, Kassala, Sudan",0.5833333333333333,0.8333333333333333,0.25,0.5,2,3,81.625
+"Tenta, South Wollo, Amhara, Ethiopia",0.5,0.5,0.0,1.0,1,2,529.4583333333334
+"Turkwell Riverine Zone, Lodwa Township, Turkana Central, Turkana, Kenya",0.8041666666666667,0.6791666666666667,-0.125,0.5,4,5,381.3541666666667
+"Urban, Bikita, Masvingo, Zimbabwe",0.3333333333333333,0.5,0.16666666666666669,0.3333333333333333,1,4,141.55172413793105
+"Urban, Bulawayo, Bulawayo, Zimbabwe",0.5,0.2,-0.3,0.25,1,5,205.7
+"Urban, Chegutu Urban, Mashonaland West, Zimbabwe",0.5,0.5,0.0,0.3333333333333333,1,4,79.07142857142857
+"Urban, Chitungwiza, Harare, Zimbabwe",0.5,0.25,-0.25,0.25,1,5,2956.676470588235
+"Urban, Epworth, Harare, Zimbabwe",0.5,0.25,-0.25,0.25,1,5,2940.823529411765
+"Urban, Harare Urban, Harare, Zimbabwe",0.5,0.25,-0.25,0.25,1,5,2940.764705882353
+"Urban, Kwekwe Urban, Midlands, Zimbabwe",0.5,0.5,0.0,0.25,1,5,2441.75
+"Western Agropastoral Zone, Waso, Samburu East, Samburu, Kenya",0.7,0.325,-0.37499999999999994,0.25,2,5,15710.583333333334
