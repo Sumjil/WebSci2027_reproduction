@@ -1,2 +1,0 @@
-experiment,n,mean,median,q025,q975,observed_gain,empirical_p,mean_proportion_test_rows_changed,mean_proportion_onset_rows_changed
-03_within_country_permutation_gains.csv,200,0.041344717820704396,0.0405979372776836,-0.007646601887896678,0.1094661392182913,0.09390406821813657,0.06467661691542288,0.8633705772811918,0.8726918238993712

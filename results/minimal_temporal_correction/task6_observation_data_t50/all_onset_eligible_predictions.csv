@@ -1,0 +1,1089 @@
+district_id,ipc_period_start,ipc_country,fold_id,threshold,ipc_lag_1,target_crisis_binary,prob_ar,prob_combined,probability_change
+"Agropastoral Belt, Bouza, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0479454058624429,0.1069894103322303,0.05904400446978741
+"Agropastoral midwest: rice, maize, pulses, Mandoto, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Ankaratra: staple crops, horticulture, milk, Ambatolampy, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Ankaratra: staple crops, horticulture, milk, Antanifotsy, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Ankaratra: staple crops, horticulture, milk, Antsirabe I, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Ankaratra: staple crops, horticulture, milk, Antsirabe II, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Ankaratra: staple crops, horticulture, milk, Betafo, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Ankaratra: staple crops, horticulture, milk, Faratsiho, Vakinankaratra, Madagascar",2022-10-01,Madagascar,1,50,0.0,0.0,0.0079576410706025,0.0090985439580526,0.0011409028874501004
+"Aïr Massif Irrigated Gardening, Tchirozerine, Agadez, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0193177041173623,0.073248604050278,0.0539308999329157
+"Bahirdar Zuria, West Gojam, Amhara, Ethiopia",2022-10-01,Ethiopia,1,50,0.0,0.0,0.0871537378503062,0.4945352840033581,0.4073815461530519
+"Benue river sugar cane, rice, and sugar estate labor, Lamurde, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0528441044868142,0.0477855142374205,-0.005058590249393702
+"Benue river sugar cane, rice, and sugar estate labor, Taraba, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0305902943404656,0.010529729385967
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Bauchi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1745430339149959,-0.43618294196892204
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Damaturu, Yobe, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.2531511773692355,-0.3575747985146825
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Gombe, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1783287882901151,-0.43239718759380286
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jere, Borno, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1938706844800251,-0.4168552914038929
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jigawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1598777330507472,-0.45084824283317076
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Maiduguri, Borno, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1979468489783854,-0.41277912690553253
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Potiskum, Yobe, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1916333561097611,-0.4190926197741569
+"Cashews with oil palm, tubers, and maize, Abia, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0074292849224925,0.0061344534176978,-0.0012948315047947006
+"Cashews with oil palm, tubers, and maize, Benue, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0204160950915116,0.0003555301370129979
+"Cashews with oil palm, tubers, and maize, Enugu, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.006796910609909,0.0071593258012276,0.00036241519131860033
+"Cashews with oil palm, tubers, and maize, Imo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0068837331095568,0.0012956667049352,-0.005588066404621599
+"Cashews with oil palm, tubers, and maize, Kogi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0182476425985478,0.0737874640819482,0.05553982148340039
+"Cassava dominant with maize, yams, and tree-crops, Benue, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0204160950915116,0.0003555301370129979
+"Cassava dominant with maize, yams, and tree-crops, Delta, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083515658119568,0.0008465010588812,-0.007505064753075601
+"Cassava dominant with maize, yams, and tree-crops, Edo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0063810281522567,0.0137966261532449,0.007415598000988201
+"Cassava dominant with maize, yams, and tree-crops, Ekiti, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0191402638560597,0.0046627963829998,-0.014477467473059901
+"Cassava dominant with maize, yams, and tree-crops, Kogi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0182476425985478,0.0737874640819482,0.05553982148340039
+"Cassava dominant with maize, yams, and tree-crops, Kwara, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0061030061792063,0.0007945471566006,-0.0053084590226057
+"Cassava dominant with maize, yams, and tree-crops, Ogun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0239927221190323,0.003659922445839,-0.0203327996731933
+"Cassava dominant with maize, yams, and tree-crops, Ondo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0063810281522567,0.0045388114702884,-0.0018422166819683002
+"Cassava dominant with maize, yams, and tree-crops, Osun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083137777508538,0.0028339609302585,-0.0054798168205953
+"Cassava dominant with maize, yams, and tree-crops, Oyo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0086457477967731,0.0024164813374719,-0.006229266459301199
+"Central Agropastoral, Fitri, Batha, Chad",2022-10-01,Chad,1,50,0.0,0.0,0.0083420796114294,0.0666402297563447,0.0582981501449153
+"Central Agropastoral, N'Djamena, N'Djamena, Chad",2022-10-01,Chad,1,50,0.0,0.0,0.005739713856882,0.1420461645068755,0.1363064506499935
+"Central Highlands, High Potential Zone, Embakasi Central, Nairobi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.1855582598366143,0.1925479963505857,0.00698973651397139
+"Central Highlands, High Potential Zone, Embakasi East, Nairobi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.6095804889202097,-0.34268321792032475
+"Central Highlands, High Potential Zone, Embakasi North, Nairobi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.6854308449271268,-0.2668328619134076
+"Central Highlands, High Potential Zone, Embakasi South, Nairobi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.5951450220403188,-0.3571186848002156
+"Central Highlands, High Potential Zone, Embakasi West, Nairobi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.7696257212370691,-0.18263798560346534
+"Central Highlands, High Potential Zone, Kikuyu, Kiambu, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.4328218671936094,-0.519441839646925
+"Central Highlands, High Potential Zone, Kinangop, Nyandarua, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.6905180426177107,-0.26174566422282375
+"Central Highlands, High Potential Zone, Kipipiri, Nyandarua, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.7204361313570092,-0.23182757548352517
+"Central Highlands, High Potential Zone, Ndaragwa, Nyandarua, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.6418663874955395,-0.3103973193449949
+"Central Highlands, High Potential Zone, Ol Jorok, Nyandarua, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.7214878390329964,-0.230775867807538
+"Central Highlands, High Potential Zone, Ol Kalou, Nyandarua, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.7066927758982676,-0.24557093094226679
+"Central Highlands, High Potential Zone, Starehe, Nairobi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.9522637068405344,0.9061833291148806,-0.046080377725653765
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Bauchi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1745430339149959,-0.43618294196892204
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Gombi, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1581461430964949,0.0553146893882299,-0.10283145370826502
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Kano, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467670237586699,0.042590090790561,-0.0041769329681089
+"Central yams and maize belt, with cassava, rice, and soybeans, Benue, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0204160950915116,0.0003555301370129979
+"Central yams and maize belt, with cassava, rice, and soybeans, Ekiti, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0191402638560597,0.0046627963829998,-0.014477467473059901
+"Central yams and maize belt, with cassava, rice, and soybeans, Federal Capital Territory, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467896562383447,0.2415249830833824,0.19473532684503772
+"Central yams and maize belt, with cassava, rice, and soybeans, Kogi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0182476425985478,0.0737874640819482,0.05553982148340039
+"Central yams and maize belt, with cassava, rice, and soybeans, Kwara, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0061030061792063,0.0007945471566006,-0.0053084590226057
+"Central yams and maize belt, with cassava, rice, and soybeans, Nasarawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1648826173148111,0.1544598162826754,-0.010422801032135692
+"Central yams and maize belt, with cassava, rice, and soybeans, Ogun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0239927221190323,0.003659922445839,-0.0203327996731933
+"Central yams and maize belt, with cassava, rice, and soybeans, Osun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083137777508538,0.0028339609302585,-0.0054798168205953
+"Central yams and maize belt, with cassava, rice, and soybeans, Oyo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0086457477967731,0.0024164813374719,-0.006229266459301199
+"Cheringoma and Muanza Maize and Cassava, Cheringoma, Sofala, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0159334480874731,0.0715525551645477,0.0556191070770746
+"Cheringoma and Muanza Maize and Cassava, Muanza, Sofala, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.019541720315204,0.089733814923092,0.070192094607888
+"Citrus fruits with tubers, cereals, soybeans, and groundnuts, Benue, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0204160950915116,0.0003555301370129979
+"Coastal Marginal Agricultural Mixed Farming Zone, Rabai, Kilifi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.0089255379992574,0.4766809087633292,0.4677553707640718
+"Coastal Medium Potential Farming Zone, Rabai, Kilifi, Kenya",2022-10-01,Kenya,1,50,0.0,0.0,0.0089255379992574,0.4766809087633292,0.4677553707640718
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Akwa Ibom, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0068734188351125,0.002069696032339,-0.0048037228027735
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Anambra, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0358696614704344,0.0010875974337582,-0.0347820640366762
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Bayelsa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0070447083773993,0.0008071887126349,-0.0062375196647644
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Cross River, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0044717514878108,-0.015588813466687801
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Delta, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083515658119568,0.00048700431333,-0.0078645614986268
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ogun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083515658119568,0.0012264091076405,-0.0071251567043163
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ondo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083515658119568,0.0015048923411038,-0.006846673470853
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Rivers, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083515658119568,0.0010433278121458,-0.007308237999811
+"Cropping and Herding with High Work Outmigration, Illéla, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0181369432093667,0.0824313162767541,0.06429437306738739
+"Cross river cocoa with oil palm, tubers, rice, and plantain, Cross River, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0195369906321528,-0.0005235743223458017
+"Eastern Arid Plateaus, Gitega, Burundi",2022-10-01,Burundi,1,50,0.0,0.0,0.0017575815551192,0.0331130747869188,0.0313554932317996
+"Eastern Central Lowland Cassava Sorghum and Groundnut Zone, Dokolo, Northern, Uganda",2022-10-01,Uganda,1,50,0.0,0.0,0.0011132388032657,0.0021405325678485,0.0010272937645828002
+"Gonder Zuria, Central Gondar, Amhara, Ethiopia",2022-10-01,Ethiopia,1,50,0.0,0.0,0.0654022864647488,0.8780099290792547,0.8126076426145059
+"Gumer, Guraghe, SNNPR, Ethiopia",2022-10-01,Ethiopia,1,50,0.0,0.0,0.0165349976376229,0.1548060162740993,0.1382710186364764
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Bauchi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.65229959457305,0.04157361868913201
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Plateau, Nigeria",2022-10-01,Nigeria,1,50,0.0,1.0,0.0637682097894136,0.5801887866449177,0.5164205768555041
+"Humid Plateaus, Gitega, Burundi",2022-10-01,Burundi,1,50,0.0,0.0,0.0017575815551192,0.0331130747869188,0.0313554932317996
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Batagarawa, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1470009165113808,0.1374900420845271,-0.009510874426853722
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Baure, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1494319241281505,0.1484353512274056,-0.0009965729007449242
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Bindawa, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1461662771340313,0.1325706990270138,-0.013595578107017503
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Charanchi, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1494319241281505,0.0846838333793918,-0.06474809074875872
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Daura, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.5237662146986659,0.1147670085692114,-0.4089992061294545
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Dutsi, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0466597326247967,0.8400602949786653,0.7934005623538686
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Ingawa, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.6761493559581279,0.0935066411566173,-0.5826427148015105
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Jigawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.117855237431123,-0.03882572301155171
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kaita, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1982817340535228,0.1073481892324082,-0.09093354482111461
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kankia, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1461662771340313,0.1090203125897335,-0.03714596454429779
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kano, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1096267808023263,-0.047054179640348415
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Katsina, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1096267808023263,-0.047054179640348415
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kurfi, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.3570443776698252,0.2003634172271505
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kusada, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1096267808023263,-0.047054179640348415
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mani, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1106498028959686,-0.046031157546706114
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mashi, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1096445229614044,-0.047036437481270316
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Matazu, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1377669863592897,-0.01891397408338502
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Rimi, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1103258102037472,-0.046355150238927514
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Sandamu, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1096267808023263,-0.047054179640348415
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Zango, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.0999280089001361,-0.05675295154253861
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Danja, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467896562383447,0.1126938542131922,0.0659041979748475
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kaduna, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.4147737506289987,0.258092790186324
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kano, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1096267808023263,-0.047054179640348415
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Malumfashi, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.1566809604426747,0.1573076075902357,0.0006266471475609992
+"Kasungu Lilongwe Plain, Dowa, Central, Malawi",2022-10-01,Malawi,1,50,0.0,0.0,0.0014493150804449,0.0031895537587773,0.0017402386783324
+"Kolfe - Keran, Region 14, Addis Ababa, Ethiopia",2022-10-01,Ethiopia,1,50,0.0,0.0,0.0040436874400193,0.0588715716940129,0.0548278842539936
+"Komadougou Irrigated Peppers, Bosso, Diffa, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0091284351493071,0.0863839464649798,0.0772555113156727
+"Komadougou Irrigated Peppers, Diffa, Diffa, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.013121399262351,0.1196356883134477,0.10651428905109671
+"Komadougou Irrigated Peppers, Maïné Soroa, Diffa, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.013121399262351,0.1196356883134477,0.10651428905109671
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Lagos, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0063810281522567,0.0057794888323627,-0.0006015393198940001
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Ogun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0063810281522567,0.0055977414736555,-0.0007832866786011998
+"Lakes Recessional Millet and Sorghum, Goundam, Tombouctou, Mali",2022-10-01,Mali,1,50,0.0,0.0,0.0146663266748611,0.0675012692281826,0.0528349425533215
+"Lakeshore and Riverbank Fishing Zone, Dokolo, Northern, Uganda",2022-10-01,Uganda,1,50,0.0,0.0,0.0088721285596097,0.0194014644447791,0.010529335885169399
+"Mid North Simsim Maize Cassava Zone, Dokolo, Northern, Uganda",2022-10-01,Uganda,1,50,0.0,0.0,0.0088721285596097,0.0194014644447791,0.010529335885169399
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Anambra, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0541707003779536,0.0824345661703291,0.028263865792375498
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Benue, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0295074306862958,0.009446865731797198
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Delta, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0059957370982136,-0.014064827856285001
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Demsa, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0528441044868142,0.0487775666351582,-0.004066537851656005
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Edo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0341476164449914,0.014087051490492795
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Fufore, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0790514002948072,0.0486589096715492,-0.030392490623258002
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Gombi, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0600103743392132,0.0808839452691437,0.02087357092993051
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Guyuk, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0528441044868142,0.048219727857047,-0.004624376629767203
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kogi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0106879993665294,-0.0093725655879692
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kwara, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0045535636289973,-0.015507001325501302
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Nasarawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0082780073132991,0.0200777779575142,0.0117997706442151
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Niger, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0295074306862958,0.009446865731797198
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Numan, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,1.0,0.0528441044868142,0.0428654552234804,-0.009978649263333805
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Taraba, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0278297955118367,0.007769230557338098
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Yola North, Adamawa, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0555955906242835,0.0522914751077117,-0.0033041155165718025
+"Nomadism and Trans-Saharan Trade, Goundam, Tombouctou, Mali",2022-10-01,Mali,1,50,0.0,0.0,0.0146663266748611,0.0675012692281826,0.0528349425533215
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Chibok, Borno, Nigeria",2022-10-01,Nigeria,1,50,0.0,1.0,0.1494319241281505,0.17566777108083,0.026235846952679498
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Hawul, Borno, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.2129250498876928,0.2952146565645374,0.08228960667684457
+"North-east sahelian: millet, sesame, cowpeas, and livestock, Bauchi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1745430339149959,-0.43618294196892204
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Bauchi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.610725975883918,0.1745430339149959,-0.43618294196892204
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kaduna, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467896562383447,0.3731438393408716,0.3263541831025269
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kano, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467670237586699,0.042590090790561,-0.0041769329681089
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Niger, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.5494033811885493,0.6287976497449,0.07939426855635079
+"North-west sorghum, maize and cotton with cross-border trade, Niger, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0637682097894136,0.1609252766702161,0.09715706688080251
+"North-west sorghum, maize, soybeans, and rice, Gusau, Zamfara, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0637682097894136,0.2289202681013374,0.1651520583119238
+"North-west sorghum, maize, soybeans, and rice, Niger, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.3120853962701553,0.2210788750428436,-0.0910065212273117
+"Northern Livestock, Goundam, Tombouctou, Mali",2022-10-01,Mali,1,50,0.0,0.0,0.0146663266748611,0.0675012692281826,0.0528349425533215
+"Not Zoned (Desert), Tchirozerine, Agadez, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0193177041173623,0.073248604050278,0.0539308999329157
+"Ouagadougou peri-urban, Kadiogo, Centre, Burkina Faso",2022-10-01,Burkina Faso,1,50,0.0,0.0,0.0041357947827331,0.0130094680770905,0.008873673294357402
+"Ouagadougou peri-urban, Oubritenga, Plateau-Central, Burkina Faso",2022-10-01,Burkina Faso,1,50,0.0,0.0,0.0041357947827331,0.0130094680770905,0.008873673294357402
+"Rainfed Millet and Sorghum Belt, Bouza, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0479454058624429,0.1069894103322303,0.05904400446978741
+"Rainfed Millet and Sorghum Belt, Illéla, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0181369432093667,0.0824313162767541,0.06429437306738739
+"Rainfed Millet and Sorghum Belt, Madaoua, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0294450588046822,0.3734809533940341,0.3440358945893519
+"Rainfed Millet and Sorghum Belt, Magaria, Zinder, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0091284351493071,0.0708974571051231,0.061769021955816
+"SANAGA-MBAM PLAIN: cocoa, plantain, pineapple, market gardening, cassava, yellow yams, smallstock, poultry, Mbam et Kim, Centre, Cameroon",2022-10-01,Cameroon,1,50,0.0,0.0,0.0012825501994328,0.0045413142110388,0.0032587640116059995
+"Sokoto millet, cowpeas, groundnuts, and livestock, Wamako, Sokoto, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0466597326247967,0.0684793424444883,0.021819609819691603
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Gusau, Zamfara, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0637682097894136,0.1714120853694757,0.1076438755800621
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kafur, Katsina, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467896562383447,0.1761529827758499,0.1293633265375052
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kano, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467670237586699,0.042590090790561,-0.0041769329681089
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467670237586699,0.1273873176876385,0.0806202939289686
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kware, Sokoto, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467670237586699,0.0418406947212295,-0.004926329037440405
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Silame, Sokoto, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0467670237586699,0.0424403193991938,-0.004326704359476102
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tambuwal, Sokoto, Nigeria",2022-10-01,Nigeria,1,50,0.0,1.0,0.0467896562383447,0.0401199836729456,-0.006669672565399097
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Wamako, Sokoto, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0466597326247967,0.0678922960531999,0.02123256342840319
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Abia, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0148541742800841,-0.005206390674414502
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Akwa Ibom, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0082056076823388,0.0016975898047945,-0.006508017877544301
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Anambra, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.007401207433889,0.0027949680879602,-0.0046062393459288
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Imo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0066666475773707,0.0009055375373071,-0.0057611100400636
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Rivers, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0063810281522567,0.0019636005313837,-0.004417427620873
+"South-east rice dominant with cassava, yams, and oil palm, Anambra, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0358696614704344,0.0039078828090389,-0.0319617786613955
+"South-east rice dominant with cassava, yams, and oil palm, Cross River, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0200605649544986,0.0195369906321528,-0.0005235743223458017
+"South-east rice dominant with cassava, yams, and oil palm, Ebonyi, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0067541548875317,0.0032782085924721,-0.0034759462950596
+"South-east rice dominant with cassava, yams, and oil palm, Enugu, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.006796910609909,0.0071593258012276,0.00036241519131860033
+"South-west cocoa with oil palm, tubers, and cereals, Ekiti, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0191402638560597,0.0046627963829998,-0.014477467473059901
+"South-west cocoa with oil palm, tubers, and cereals, Ondo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0063810281522567,0.0045388114702884,-0.0018422166819683002
+"South-west cocoa with oil palm, tubers, and cereals, Osun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0083137777508538,0.0028339609302585,-0.0054798168205953
+"South-west cocoa with oil palm, tubers, and cereals, Oyo, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0086457477967731,0.0024164813374719,-0.006229266459301199
+"South-west rice, cassava, and cattle with cross-border trade, Ogun, Nigeria",2022-10-01,Nigeria,1,50,0.0,0.0,0.0239927221190323,0.003659922445839,-0.0203327996731933
+"Southeastern Marginal Mixed Farming Zone, Kitui Central, Kitui, Kenya",2022-10-01,Kenya,1,50,0.0,1.0,0.9522637068405344,0.9147711776308874,-0.03749252920964696
+"Southern Coastal Rishing, Manioc, and Maize, Boane, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0016768974810252,0.0034214262180908,0.0017445287370656001
+"Southern Coastal Rishing, Manioc, and Maize, Cidade Da Matola, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0115109651460547,0.003097814686159,-0.008413150459895699
+"Southern Coastal Rishing, Manioc, and Maize, Cidade De Maputo, Maputo City, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.002883772972594,0.002046317498445,-0.000837455474149
+"Southern Coastal Rishing, Manioc, and Maize, Manhiça, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.002883772972594,0.002046317498445,-0.000837455474149
+"Southern Coastal Rishing, Manioc, and Maize, Marracuene, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0027597731042201,0.0017427664453196,-0.0010170066589005001
+"Southern Coastal Rishing, Manioc, and Maize, Matutuine, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0027597731042201,0.0017427664453196,-0.0010170066589005001
+"Southern Highland Cattle and Mixed Cropping, Boane, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0016768974810252,0.0034214262180908,0.0017445287370656001
+"Southern Highland Cattle and Mixed Cropping, Magude, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0196815020458918,0.0152972622798542,-0.004384239766037601
+"Southern Highland Cattle and Mixed Cropping, Matutuine, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0027597731042201,0.0017427664453196,-0.0010170066589005001
+"Southern Highland Cattle and Mixed Cropping, Moamba, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0027597731042201,0.0017427664453196,-0.0010170066589005001
+"Southern Highland Cattle and Mixed Cropping, Namaacha, Maputo, Mozambique",2022-10-01,Mozambique,1,50,0.0,0.0,0.0027597731042201,0.0016892256921081,-0.0010705474121120002
+"Southern Highlands, Gitega, Burundi",2022-10-01,Burundi,1,50,0.0,0.0,0.0017575815551192,0.0331130747869188,0.0313554932317996
+"Southern Irrigated Cash Crops, Bouza, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0479454058624429,0.1069894103322303,0.05904400446978741
+"Southern Irrigated Cash Crops, Madaoua, Tahoua, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0294450588046822,0.3734809533940341,0.3440358945893519
+"Southern Irrigated Cash Crops, Magaria, Zinder, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0091284351493071,0.0708974571051231,0.061769021955816
+"Transhumant and Nomad Pastoralism, Tchirozerine, Agadez, Niger",2022-10-01,Niger,1,50,0.0,0.0,0.0193177041173623,0.073248604050278,0.0539308999329157
+"Urban, Bamako, Bamako, Mali",2022-10-01,Mali,1,50,0.0,0.0,0.000746698309717,0.0005664066476888,-0.00018029166202820001
+"Agropastoral midwest: rice, maize, pulses, Mandoto, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0030489237311876,0.0023242268243109
+"Ankaratra: staple crops, horticulture, milk, Ambatolampy, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0030489237311876,0.0023242268243109
+"Ankaratra: staple crops, horticulture, milk, Antanifotsy, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0031971473126395,0.0024724504057628
+"Ankaratra: staple crops, horticulture, milk, Antsirabe I, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0030489237311876,0.0023242268243109
+"Ankaratra: staple crops, horticulture, milk, Antsirabe II, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0030489237311876,0.0023242268243109
+"Ankaratra: staple crops, horticulture, milk, Betafo, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0030489237311876,0.0023242268243109
+"Ankaratra: staple crops, horticulture, milk, Faratsiho, Vakinankaratra, Madagascar",2023-02-01,Madagascar,2,50,0.0,0.0,0.0007246969068767,0.0029774752429388,0.0022527783360621
+"Aïr Massif Irrigated Gardening, Tchirozerine, Agadez, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0003333494829539,0.0022944964990012,0.0019611470160473
+"Bahirdar Zuria, West Gojam, Amhara, Ethiopia",2023-02-01,Ethiopia,2,50,0.0,,0.7811271257090344,0.4496781687811391,-0.33144895692789533
+"Benue river sugar cane, rice, and sugar estate labor, Lamurde, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0113822939292147,0.047452499711684,0.0360702057824693
+"Benue river sugar cane, rice, and sugar estate labor, Taraba, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0521681513414675,0.039913646488689405
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Bauchi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0457193655891969,0.0329342684213906
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Damaturu, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0502747400951417,0.0374896429273354
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fika, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0545289690356007,0.2062811092620005,0.1517521402263998
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fune, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0545289690356007,0.0372719112393417,-0.017257057796259002
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Gombe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0445039893719167,0.0317188922041104
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jakusko, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2733155402334051,0.4217723055684581,0.14845676533505298
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jere, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0462206353625838,0.0334355381947775
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jigawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0571375749314426,0.0443524777636363
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Kaga, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,1.0,0.2733155402334051,0.4440359930855334,0.17072045285212828
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Konduga, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3341466540065642,0.5355797620230919,0.2014331080165277
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Kukawa, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3979323944709901,0.4702615227676602,0.0723291282966701
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Maiduguri, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0477637082910332,0.0349786111232269
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Monguno, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3979323944709901,0.4702615227676602,0.0723291282966701
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Nangere, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3341466540065642,0.4333549674014393,0.09920831339487513
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Nganzai, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,1.0,0.3979323944709901,0.4692562788914055,0.07132388442041537
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Potiskum, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0428377453023926,0.0300526481345863
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Tarmuwa, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3341466540065642,0.4450059213982766,0.11085926739171242
+"Cashews with oil palm, tubers, and maize, Abia, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.009500588518905,0.0052444198324359,-0.0042561686864691
+"Cashews with oil palm, tubers, and maize, Benue, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0503392089708956,0.038084704118117506
+"Cashews with oil palm, tubers, and maize, Enugu, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.009500588518905,0.0097110756307607,0.00021048711185570057
+"Cashews with oil palm, tubers, and maize, Imo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102025978872189,0.071305012553663,0.0611024146664441
+"Cashews with oil palm, tubers, and maize, Kogi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102582784885473,0.0015339598056315,-0.0087243186829158
+"Cassava dominant with maize, yams, and tree-crops, Benue, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0503392089708956,0.038084704118117506
+"Cassava dominant with maize, yams, and tree-crops, Delta, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0054304768508679,-0.002808569975792901
+"Cassava dominant with maize, yams, and tree-crops, Edo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0071948172230332,0.0013904826708498,-0.005804334552183399
+"Cassava dominant with maize, yams, and tree-crops, Ekiti, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102025978872189,0.0006382902724866,-0.009564307614732299
+"Cassava dominant with maize, yams, and tree-crops, Kogi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102582784885473,0.0015339598056315,-0.0087243186829158
+"Cassava dominant with maize, yams, and tree-crops, Kwara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0033517526909015,0.0010616804738382,-0.0022900722170633003
+"Cassava dominant with maize, yams, and tree-crops, Ogun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0024931704854739,0.0020776497489627,-0.00041552073651120007
+"Cassava dominant with maize, yams, and tree-crops, Ondo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0034280967445836,0.0085463286276473,0.005118231883063699
+"Cassava dominant with maize, yams, and tree-crops, Osun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0034133549084199,0.0027621203616856,-0.0006512345467342999
+"Cassava dominant with maize, yams, and tree-crops, Oyo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0023878743187035,0.0024219709051759,3.4096586472399677e-05
+"Central Agropastoral, Fitri, Batha, Chad",2023-02-01,Chad,2,50,0.0,0.0,0.0071083998976679,0.0134326767418385,0.0063242768441706
+"Central Agropastoral, N'Djamena, N'Djamena, Chad",2023-02-01,Chad,2,50,0.0,0.0,0.0231268172795856,0.2342585365620886,0.211131719282503
+"Central Highlands, High Potential Zone, Embakasi Central, Nairobi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.7428037416918081,0.2080996872433818,-0.5347040544484263
+"Central Highlands, High Potential Zone, Embakasi East, Nairobi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.5161260977827565,0.28660928986844963
+"Central Highlands, High Potential Zone, Embakasi North, Nairobi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.3348988399435465,0.10538203202923963
+"Central Highlands, High Potential Zone, Embakasi South, Nairobi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.4756960778457645,0.2461792699314576
+"Central Highlands, High Potential Zone, Embakasi West, Nairobi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.4653266551479647,0.23580984723365778
+"Central Highlands, High Potential Zone, Kikuyu, Kiambu, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.2748060840629471,0.0452892761486402
+"Central Highlands, High Potential Zone, Kinangop, Nyandarua, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.6805906361713353,0.4510738282570284
+"Central Highlands, High Potential Zone, Kipipiri, Nyandarua, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.6902762862225843,0.4607594783082774
+"Central Highlands, High Potential Zone, Ndaragwa, Nyandarua, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.6951403068436358,0.4656234989293289
+"Central Highlands, High Potential Zone, Ol Jorok, Nyandarua, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.692890805669066,0.4633739977547591
+"Central Highlands, High Potential Zone, Ol Kalou, Nyandarua, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.6956680551412547,0.46615124722694784
+"Central Highlands, High Potential Zone, Starehe, Nairobi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.6799522651931605,0.45043545727885365
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Bauchi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0457193655891969,0.0329342684213906
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Gombi, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0095841803410284,0.0158134097814281,0.0062292294403997
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Kano, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1333700259731781,0.0310795482147931,-0.102290477758385
+"Central yams and maize belt, with cassava, rice, and soybeans, Benue, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0503392089708956,0.038084704118117506
+"Central yams and maize belt, with cassava, rice, and soybeans, Ekiti, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102025978872189,0.0006382902724866,-0.009564307614732299
+"Central yams and maize belt, with cassava, rice, and soybeans, Federal Capital Territory, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1569756634466166,0.0577231277972252,-0.09925253564939139
+"Central yams and maize belt, with cassava, rice, and soybeans, Kogi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102582784885473,0.0015339598056315,-0.0087243186829158
+"Central yams and maize belt, with cassava, rice, and soybeans, Kwara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0033517526909015,0.0010616804738382,-0.0022900722170633003
+"Central yams and maize belt, with cassava, rice, and soybeans, Nasarawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0331803176092587,0.1876260353553126,0.15444571774605392
+"Central yams and maize belt, with cassava, rice, and soybeans, Ogun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0024931704854739,0.0020776497489627,-0.00041552073651120007
+"Central yams and maize belt, with cassava, rice, and soybeans, Osun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0034133549084199,0.0027621203616856,-0.0006512345467342999
+"Central yams and maize belt, with cassava, rice, and soybeans, Oyo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0023878743187035,0.0024219709051759,3.4096586472399677e-05
+"Cheringoma and Muanza Maize and Cassava, Cheringoma, Sofala, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0083054149553353,0.0195078625684365,0.0112024476131012
+"Cheringoma and Muanza Maize and Cassava, Muanza, Sofala, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0243740039847968,0.074995880978891,0.05062187699409419
+"Citrus fruits with tubers, cereals, soybeans, and groundnuts, Benue, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0503392089708956,0.038084704118117506
+"Coastal Marginal Agricultural Mixed Farming Zone, Rabai, Kilifi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.0819318232025731,0.0568190386112167,-0.0251127845913564
+"Coastal Medium Potential Farming Zone, Rabai, Kilifi, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.0819318232025731,0.0568190386112167,-0.0251127845913564
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Akwa Ibom, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0095368928099284,0.0009709543860636,-0.0085659384238648
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Anambra, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0055820365028823,-0.0026570103237785
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Bayelsa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082773085346474,0.0171673835292555,0.008890074994608099
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Cross River, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.022956517923947,0.0107649127158272,-0.012191605208119802
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Delta, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0098570050390387,0.0016179582123778992
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ogun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0120452672913717,0.003806220464710899
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ondo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0040049737340288,-0.004234073092632001
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Rivers, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0109103455130821,0.002671298686421299
+"Cropping and Herding with High Work Outmigration, Illéla, Tahoua, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0005064637155706,0.0054363500656804,0.0049298863501098
+"Cross river cocoa with oil palm, tubers, rice, and plantain, Cross River, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.022956517923947,0.0047369113051749,-0.018219606618772102
+"Eastern Arid Plateaus, Gitega, Burundi",2023-02-01,Burundi,2,50,0.0,0.0,0.0004817150014075,0.0075339294563581,0.0070522144549506
+"Eastern Central Lowland Cassava Sorghum and Groundnut Zone, Dokolo, Northern, Uganda",2023-02-01,Uganda,2,50,0.0,0.0,0.000417396122925,0.010149657841168,0.009732261718242999
+"Ginger and turmeric with maize, sorghum, yams, and acha (Digitaria), Kaduna, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.157376531369531,0.4903736972939752,0.33299716592444417
+"Gonder Zuria, Central Gondar, Amhara, Ethiopia",2023-02-01,Ethiopia,2,50,0.0,0.0,0.1346938892348893,0.6122416133264258,0.47754772409153645
+"Guba Lafto, North Wello, Amhara, Ethiopia",2023-02-01,Ethiopia,2,50,0.0,,0.7243108458632573,0.4813937389559929,-0.24291710690726442
+"Gumer, Guraghe, SNNPR, Ethiopia",2023-02-01,Ethiopia,2,50,0.0,,0.6459239321220375,0.1068536560783374,-0.5390702760437001
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Bauchi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.103628892097546,0.0908437949297397
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Plateau, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0409586479729128,0.2330206418618675,0.1920619938889547
+"Humid Plateaus, Gitega, Burundi",2023-02-01,Burundi,2,50,0.0,0.0,0.0004817150014075,0.0075339294563581,0.0070522144549506
+"Kakuma Refugee Camp, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2055360254985395,0.819893310943279,0.6143572854447394
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Batagarawa, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.017513767304822,0.0046000062526835,-0.012913761052138501
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Baure, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.017513767304822,0.0046506357558003,-0.0128631315490217
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Bindawa, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0117859381451923,0.0023931903276213,-0.009392747817571
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Charanchi, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0123389064394515,0.003820929706788,-0.0085179767326635
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Daura, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0094125420421556,0.002430256855678,-0.0069822851864776
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Dutsi, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0222703153598454,0.0468172859053903,0.0245469705455449
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Ingawa, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0113822939292147,0.0025116527163896,-0.0088706412128251
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Jigawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0159290274498768,-0.0320506075260897
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kaita, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0202881834842822,0.0032466730542536,-0.0170415104300286
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kankia, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0117817242754317,0.0028987653022166,-0.0088829589732151
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kano, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0112583088995173,-0.0367213260764492
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Katsina, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0112583088995173,-0.0367213260764492
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kurfi, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0081688405576381,-0.0398107944183284
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kusada, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.012182145692231,-0.0357974892837355
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mai'Adua, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1869838284784921,0.2177983164087723,0.030814487930280215
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mani, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0113687292660703,-0.0366109057098962
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mashi, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0112583088995173,-0.0367213260764492
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Matazu, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0221023189304628,-0.025877316045503702
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Rimi, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0136748940269307,-0.0343047409490358
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Sandamu, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0112583088995173,-0.0367213260764492
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Zango, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0121411959095504,-0.0358384390664161
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Dandume, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1298298657228412,0.371600194533369,0.24177032881052782
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Danja, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2173228927140092,0.0192357455590038,-0.19808714715500542
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Funtua, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1869838284784921,0.1267954014684888,-0.06018842701000329
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kaduna, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.1506003695111514,0.10262073453518492
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kafur, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2548429672068972,0.0899053240159864,-0.1649376431909108
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kankara, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1869838284784921,0.1818694620592231,-0.00511436641926899
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kano, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.0112583088995173,-0.0367213260764492
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Malumfashi, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0479796349759665,0.034060025080008,-0.013919609895958501
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Musawa, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0716004328579825,0.0890649057903387,0.0174644729323562
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Sabuwa, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,1.0,0.0716004328579825,0.0697828834979593,-0.0018175493600231934
+"Kasungu Lilongwe Plain, Dowa, Central, Malawi",2023-02-01,Malawi,2,50,0.0,0.0,0.0004552728068324,0.0097720552205849,0.0093167824137525
+"Kolfe - Keran, Region 14, Addis Ababa, Ethiopia",2023-02-01,Ethiopia,2,50,0.0,0.0,0.3828523296064339,0.136271608394221,-0.2465807212122129
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Lagos, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0089645910491328,0.002350322790507,-0.006614268258625799
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Ogun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0089645910491328,0.0014848263772278,-0.007479764671904999
+"Lakes Recessional Millet and Sorghum, Goundam, Tombouctou, Mali",2023-02-01,Mali,2,50,0.0,0.0,0.0004080732151138,0.0092977647330724,0.0088896915179586
+"Lakeshore and Riverbank Fishing Zone, Dokolo, Northern, Uganda",2023-02-01,Uganda,2,50,0.0,0.0,0.0017951131794696,0.0422699874134012,0.0404748742339316
+"Lasta, North Wello, Amhara, Ethiopia",2023-02-01,Ethiopia,2,50,0.0,,0.7832381999892326,0.6360391267683096,-0.14719907322092296
+"Lusulu, Lupane and Southern Gokwe Mixed Agriculture, Kwekwe Rural, Midlands, Zimbabwe",2023-02-01,Zimbabwe,2,50,0.0,0.0,0.0053074061255208,0.0413784162927302,0.0360710101672094
+"Mid North Simsim Maize Cassava Zone, Dokolo, Northern, Uganda",2023-02-01,Uganda,2,50,0.0,0.0,0.0017951131794696,0.0422699874134012,0.0404748742339316
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Anambra, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0117817242754317,0.0075450462001964,-0.0042366780752353
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Benue, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0066723092495429,-0.0055821956032351995
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Delta, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0317408865153625,0.0194863816625844
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Demsa, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0113822939292147,0.0088803488475691,-0.0025019450816456
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Edo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0098684269331808,-0.0023860779195972997
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Fufore, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0153703119678331,0.0068715604338858,-0.008498751533947298
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Gombi, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0117817242754317,0.0326615137402126,0.020879789464780904
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Guyuk, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0113822939292147,0.0077663545809526,-0.0036159393482621
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kogi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0098481375611276,-0.0024063672916504984
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kwara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0078415622354725,-0.0044129426173055986
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Nasarawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0095815183698985,0.0292197156049695,0.019638197235071
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Niger, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.0066723092495429,-0.0055821956032351995
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Numan, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0113822939292147,0.0065584434677511,-0.0048238504614636
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Taraba, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0122545048527781,0.010641621872454,-0.0016128829803240992
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Yola North, Adamawa, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0131502431325637,0.0083133231303984,-0.004836920002165301
+"Nomadism and Trans-Saharan Trade, Goundam, Tombouctou, Mali",2023-02-01,Mali,2,50,0.0,0.0,0.0004080732151138,0.0092977647330724,0.0088896915179586
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Chibok, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.052764252433002,0.0712713893825214,0.018507136949519394
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Damboa, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,1.0,0.4778454788194922,0.3596411121308701,-0.11820436668862211
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Hawul, Borno, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0094125420421556,0.0034233974447445,-0.0059891445974111
+"North-east sahelian: millet, sesame, cowpeas, and livestock, Bauchi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0457193655891969,0.0329342684213906
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Bauchi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0127850971678063,0.0457193655891969,0.0329342684213906
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kaduna, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1245783779653084,0.2097141853296852,0.08513580736437679
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kano, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1333700259731781,0.0310795482147931,-0.102290477758385
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Niger, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3708554984095205,0.6846340569147559,0.3137785585052354
+"North-west sorghum, maize and cotton with cross-border trade, Niger, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0815683371508537,0.2171572826817197,0.13558894553086598
+"North-west sorghum, maize, soybeans, and rice, Gusau, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0436665603207263,0.0817386534367385,0.0380720931160122
+"North-west sorghum, maize, soybeans, and rice, Niger, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1563260575695873,0.5563478837390455,0.40002182616945825
+"Northern Cattle and Cereal Farming, Kwekwe Rural, Midlands, Zimbabwe",2023-02-01,Zimbabwe,2,50,0.0,0.0,0.0484139182211459,0.2352919991116513,0.1868780808905054
+"Northern Livestock, Goundam, Tombouctou, Mali",2023-02-01,Mali,2,50,0.0,0.0,0.0004080732151138,0.0092977647330724,0.0088896915179586
+"Not Zoned (Desert), Tchirozerine, Agadez, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0003333494829539,0.0022944964990012,0.0019611470160473
+"Ouagadougou peri-urban, Kadiogo, Centre, Burkina Faso",2023-02-01,Burkina Faso,2,50,0.0,0.0,0.00078634199301,0.0058993773047424,0.0051130353117324
+"Ouagadougou peri-urban, Oubritenga, Plateau-Central, Burkina Faso",2023-02-01,Burkina Faso,2,50,0.0,0.0,0.00078634199301,0.0058512152274311,0.0050648732344211
+"Rainfed Millet and Sorghum Belt, Illéla, Tahoua, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0005064637155706,0.0054363500656804,0.0049298863501098
+"Rainfed Millet and Sorghum Belt, Madaoua, Tahoua, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0027468415385144,0.0048317073682192,0.0020848658297048
+"Rainfed Millet and Sorghum Belt, Magaria, Zinder, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.002519499246532,0.0063488141106497,0.0038293148641177
+"SANAGA-MBAM PLAIN: cocoa, plantain, pineapple, market gardening, cassava, yellow yams, smallstock, poultry, Mbam et Kim, Centre, Cameroon",2023-02-01,Cameroon,2,50,0.0,0.0,0.0005109770462011,0.0275033137468578,0.026992336700656698
+"Sokoto millet, cowpeas, groundnuts, and livestock, Kaura-Namoda, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.5608321615442261,0.6011675627687959,0.0403354012245698
+"Sokoto millet, cowpeas, groundnuts, and livestock, Wamako, Sokoto, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1838688752947889,0.0672591643785617,-0.1166097109162272
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bakura, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1900990446161574,0.072941954131266,-0.1171570904848914
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bungudu, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.3201712939752979,0.1755696152901171,-0.1446016786851808
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bursari, Yobe, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2236983681504585,0.0682088303713655,-0.15548953777909297
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Gusau, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0436665603207263,0.063713412165825,0.020046851845098704
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kafur, Katsina, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2126010766867987,0.011892465356377,-0.2007086113304217
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kano, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1333700259731781,0.0310795482147931,-0.102290477758385
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kaura-Namoda, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.5608321615442261,0.5807835874206025,0.01995142587637644
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1333700259731781,0.0098582583408423,-0.12351176763233579
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kware, Sokoto, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2126010766867987,0.024587161089936,-0.1880139155968627
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Silame, Sokoto, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.2126010766867987,0.0516788510459523,-0.1609222256408464
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Talata Mafara, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1465693920800775,0.3840261666824753,0.2374567746023978
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tambuwal, Sokoto, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0815683371508537,0.0255338855761071,-0.0560344515747466
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tsafe, Zamfara, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1465693920800775,0.3639255219670183,0.21735612988694078
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Wamako, Sokoto, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.1660216462018554,0.0296025079835449,-0.13641913821831048
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Abia, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0095841803410284,0.0046297912881939,-0.0049543890528345
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Akwa Ibom, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102025978872189,0.0014275664729257,-0.0087750314142932
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Anambra, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0080409316337737,0.0124251807442362,0.0043842491104625
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Imo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0080472290444728,0.0496282080408205,0.0415809789963477
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Rivers, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0134926472086551,0.0043125570212457,-0.009180090187409399
+"South-east rice dominant with cassava, yams, and oil palm, Anambra, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0082390468266608,0.0095829230039065,0.0013438761772456998
+"South-east rice dominant with cassava, yams, and oil palm, Cross River, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.022956517923947,0.0047369113051749,-0.018219606618772102
+"South-east rice dominant with cassava, yams, and oil palm, Ebonyi, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0095815183698985,0.0051655712417761,-0.0044159471281224
+"South-east rice dominant with cassava, yams, and oil palm, Enugu, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.009500588518905,0.0097110756307607,0.00021048711185570057
+"South-west cocoa with oil palm, tubers, and cereals, Ekiti, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0102025978872189,0.0006382902724866,-0.009564307614732299
+"South-west cocoa with oil palm, tubers, and cereals, Ondo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0034280967445836,0.0085463286276473,0.005118231883063699
+"South-west cocoa with oil palm, tubers, and cereals, Osun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0034133549084199,0.0027621203616856,-0.0006512345467342999
+"South-west cocoa with oil palm, tubers, and cereals, Oyo, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0023878743187035,0.0024219709051759,3.4096586472399677e-05
+"South-west rice, cassava, and cattle with cross-border trade, Ogun, Nigeria",2023-02-01,Nigeria,2,50,0.0,0.0,0.0024931704854739,0.0020776497489627,-0.00041552073651120007
+"Southeastern Marginal Mixed Farming Zone, Kitui Central, Kitui, Kenya",2023-02-01,Kenya,2,50,0.0,0.0,0.2295168079143069,0.0917284703257466,-0.1377883375885603
+"Southern Coastal Rishing, Manioc, and Maize, Boane, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0008840222258887,0.0020736825216605,0.0011896602957717998
+"Southern Coastal Rishing, Manioc, and Maize, Cidade Da Matola, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Coastal Rishing, Manioc, and Maize, Cidade De Maputo, Maputo City, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Coastal Rishing, Manioc, and Maize, Manhiça, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Coastal Rishing, Manioc, and Maize, Marracuene, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Coastal Rishing, Manioc, and Maize, Matutuine, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Highland Cattle and Mixed Cropping, Boane, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0008840222258887,0.0020736825216605,0.0011896602957717998
+"Southern Highland Cattle and Mixed Cropping, Magude, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0065389324059195,0.0080675092461351,0.0015285768402156005
+"Southern Highland Cattle and Mixed Cropping, Matutuine, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Highland Cattle and Mixed Cropping, Moamba, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020736825216605,0.0009036512400630997
+"Southern Highland Cattle and Mixed Cropping, Namaacha, Maputo, Mozambique",2023-02-01,Mozambique,2,50,0.0,0.0,0.0011700312815974,0.0020787660083476,0.0009087347267502
+"Southern Highlands, Gitega, Burundi",2023-02-01,Burundi,2,50,0.0,0.0,0.0004817150014075,0.0075339294563581,0.0070522144549506
+"Southern Irrigated Cash Crops, Madaoua, Tahoua, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0027468415385144,0.0048317073682192,0.0020848658297048
+"Southern Irrigated Cash Crops, Magaria, Zinder, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.002519499246532,0.0063488141106497,0.0038293148641177
+"Transhumant and Nomad Pastoralism, Tchirozerine, Agadez, Niger",2023-02-01,Niger,2,50,0.0,0.0,0.0003333494829539,0.0022944964990012,0.0019611470160473
+"Urban, Chitungwiza, Harare, Zimbabwe",2023-02-01,Zimbabwe,2,50,0.0,0.0,0.0042381390808578,0.0051733303124825,0.0009351912316247005
+"Urban, Epworth, Harare, Zimbabwe",2023-02-01,Zimbabwe,2,50,0.0,0.0,0.0023697988217364,0.004419620972971,0.0020498221512345997
+"Urban, Harare Urban, Harare, Zimbabwe",2023-02-01,Zimbabwe,2,50,0.0,0.0,0.0023697988217364,0.004419620972971,0.0020498221512345997
+"Urban, Kwekwe Urban, Midlands, Zimbabwe",2023-02-01,Zimbabwe,2,50,0.0,0.0,0.0053074061255208,0.0413784162927302,0.0360710101672094
+"Agropastoral midwest: rice, maize, pulses, Mandoto, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.0022284426891575,0.0021122937073797
+"Ankaratra: staple crops, horticulture, milk, Ambatolampy, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.0022284426891575,0.0021122937073797
+"Ankaratra: staple crops, horticulture, milk, Antanifotsy, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.0022571064575149,0.0021409574757371
+"Ankaratra: staple crops, horticulture, milk, Antsirabe I, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.0022284426891575,0.0021122937073797
+"Ankaratra: staple crops, horticulture, milk, Antsirabe II, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.0022284426891575,0.0021122937073797
+"Ankaratra: staple crops, horticulture, milk, Betafo, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.002116337725792,0.0020001887440142
+"Ankaratra: staple crops, horticulture, milk, Faratsiho, Vakinankaratra, Madagascar",2023-06-01,Madagascar,3,50,0.0,0.0,0.0001161489817778,0.0021210563427216,0.0020049073609438
+"Aïr Massif Irrigated Gardening, Tchirozerine, Agadez, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.000247059446504,0.0026206561100034,0.0023735966634994
+"Bahirdar Zuria, West Gojam, Amhara, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,,0.0742690845869014,0.0935195946503195,0.019250510063418103
+"Benue river sugar cane, rice, and sugar estate labor, Lamurde, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0628882575817558,0.0052790572481072,-0.0576092003336486
+"Benue river sugar cane, rice, and sugar estate labor, Taraba, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0069398377590852,-0.0059386798863186995
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Bauchi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0099234651096915,-0.0045650777212805
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Damaturu, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0092924241651359,-0.005196118665836099
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fika, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0278980222038645,0.0183274536439833,-0.009570568559881198
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fune, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0278980222038645,0.0088644354697903,-0.0190335867340742
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Gombe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0080261040383931,-0.006462438792578899
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jakusko, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.2143754110484422,0.141039004780192,-0.07333640626825022
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jere, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0091900259929624,-0.005298516838009599
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jigawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.012230560497635,-0.002257982333336999
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Konduga, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.2726492760827389,0.1776054826030029,-0.09504379347973602
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Maiduguri, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0137179129580046,-0.0007706298729673999
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Monguno, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.3046420090595806,0.1634166347052857,-0.1412253743542949
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Nangere, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.2726492760827389,0.1361875994019735,-0.13646167668076542
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Nganzai, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,1.0,0.3046420090595806,0.1681786778589417,-0.13646333120063892
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Potiskum, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0096562994222782,-0.004832243408693799
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Tarmuwa, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.2726492760827389,0.1540569976883187,-0.11859227839442021
+"Cashews with oil palm, tubers, and maize, Abia, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0124940411757092,0.0008203402043931,-0.011673700971316099
+"Cashews with oil palm, tubers, and maize, Benue, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0055125730407252,-0.0073659446046787
+"Cashews with oil palm, tubers, and maize, Enugu, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0119764015863794,0.0012435595206097,-0.0107328420657697
+"Cashews with oil palm, tubers, and maize, Imo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0119764015863794,0.0017390262390282,-0.0102373753473512
+"Cashews with oil palm, tubers, and maize, Kogi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0136567226507749,0.0009765562983598,-0.0126801663524151
+"Cassava dominant with maize, yams, and tree-crops, Benue, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0055125730407252,-0.0073659446046787
+"Cassava dominant with maize, yams, and tree-crops, Delta, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132779072094615,0.0019193866543007,-0.0113585205551608
+"Cassava dominant with maize, yams, and tree-crops, Edo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0131094633401476,0.000664032159863,-0.0124454311802846
+"Cassava dominant with maize, yams, and tree-crops, Ekiti, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0277134789206712,0.0005819776708867,-0.027131501249784497
+"Cassava dominant with maize, yams, and tree-crops, Kogi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0136567226507749,0.0009765562983598,-0.0126801663524151
+"Cassava dominant with maize, yams, and tree-crops, Kwara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0117565318136728,0.0008224049059304,-0.0109341269077424
+"Cassava dominant with maize, yams, and tree-crops, Ogun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0120294690940232,0.0027271280861881,-0.0093023410078351
+"Cassava dominant with maize, yams, and tree-crops, Ondo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132066509334977,0.0027135822949601,-0.010493068638537599
+"Cassava dominant with maize, yams, and tree-crops, Osun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0120600136203032,0.0010677987515501,-0.0109922148687531
+"Cassava dominant with maize, yams, and tree-crops, Oyo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132843398762434,0.0015315599750223,-0.0117527799012211
+"Central Agropastoral, Fitri, Batha, Chad",2023-06-01,Chad,3,50,0.0,0.0,0.0005965883730768,0.0080350698280255,0.0074384814549487
+"Central Agropastoral, N'Djamena, N'Djamena, Chad",2023-06-01,Chad,3,50,0.0,0.0,0.0024502928314742,0.0428962598834834,0.040445967052009195
+"Central Highlands, High Potential Zone, Embakasi Central, Nairobi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.2319412922106534,0.0902953230238698,-0.1416459691867836
+"Central Highlands, High Potential Zone, Embakasi East, Nairobi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.1310883495655822,0.0867198764395875
+"Central Highlands, High Potential Zone, Embakasi North, Nairobi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.1123376874133801,0.0679692142873854
+"Central Highlands, High Potential Zone, Embakasi South, Nairobi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.1618092704432066,0.11744079731721188
+"Central Highlands, High Potential Zone, Embakasi West, Nairobi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.1471998801275128,0.1028314070015181
+"Central Highlands, High Potential Zone, Kikuyu, Kiambu, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.136984640302946,0.09261616717695129
+"Central Highlands, High Potential Zone, Kinangop, Nyandarua, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.2408219556996734,0.1964534825736787
+"Central Highlands, High Potential Zone, Kipipiri, Nyandarua, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.2594465326067298,0.21507805948073508
+"Central Highlands, High Potential Zone, Ndaragwa, Nyandarua, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.2444889437195913,0.20012047059359658
+"Central Highlands, High Potential Zone, Ol Jorok, Nyandarua, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.2658846996406604,0.2215162265146657
+"Central Highlands, High Potential Zone, Ol Kalou, Nyandarua, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.2658846996406604,0.2215162265146657
+"Central Highlands, High Potential Zone, Starehe, Nairobi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0443684731259947,0.0246956031227223,-0.019672870003272398
+"Central Irrigated Schemes, Halfa Aj Jadeedah, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Central Irrigated Schemes, Jebel Awlia, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Central Irrigated Schemes, Reifi Nahr Atbara, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3366450533019449,0.32846867148524206
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Bauchi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0099234651096915,-0.0045650777212805
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Gombi, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0535289986789254,0.0083396722611857,-0.045189326417739706
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Kano, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1889096411079484,0.0062820726553759,-0.1826275684525725
+"Central yams and maize belt, with cassava, rice, and soybeans, Benue, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0055125730407252,-0.0073659446046787
+"Central yams and maize belt, with cassava, rice, and soybeans, Ekiti, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0277134789206712,0.0005819776708867,-0.027131501249784497
+"Central yams and maize belt, with cassava, rice, and soybeans, Federal Capital Territory, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.3220554185900827,0.0142047979303593,-0.3078506206597234
+"Central yams and maize belt, with cassava, rice, and soybeans, Kaduna, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.3911171217515848,0.202655031379661,-0.1884620903719238
+"Central yams and maize belt, with cassava, rice, and soybeans, Kogi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0136567226507749,0.0009765562983598,-0.0126801663524151
+"Central yams and maize belt, with cassava, rice, and soybeans, Kwara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0117565318136728,0.0008224049059304,-0.0109341269077424
+"Central yams and maize belt, with cassava, rice, and soybeans, Nasarawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0126456973776347,0.0074177266519851,-0.0052279707256496005
+"Central yams and maize belt, with cassava, rice, and soybeans, Ogun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0120294690940232,0.0027271280861881,-0.0093023410078351
+"Central yams and maize belt, with cassava, rice, and soybeans, Osun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0120600136203032,0.0010677987515501,-0.0109922148687531
+"Central yams and maize belt, with cassava, rice, and soybeans, Oyo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132843398762434,0.0015315599750223,-0.0117527799012211
+"Cheringoma and Muanza Maize and Cassava, Cheringoma, Sofala, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0060374664395757,0.0105371102065468,0.0044996437669711
+"Cheringoma and Muanza Maize and Cassava, Muanza, Sofala, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0060374664395757,0.0105371102065468,0.0044996437669711
+"Citrus fruits with tubers, cereals, soybeans, and groundnuts, Benue, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0055125730407252,-0.0073659446046787
+"Coastal Marginal Agricultural Mixed Farming Zone, Rabai, Kilifi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0181202514800678,0.0613216717835638,0.043201420303495996
+"Coastal Medium Potential Farming Zone, Rabai, Kilifi, Kenya",2023-06-01,Kenya,3,50,0.0,0.0,0.0181202514800678,0.0613216717835638,0.043201420303495996
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Akwa Ibom, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0131357150461492,0.0026113274531584,-0.0105243875929908
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Anambra, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128376930238841,0.005660582528355,-0.0071771104955291
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Bayelsa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132066509334977,0.0013889608583457,-0.011817690075152
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Cross River, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0277134789206712,0.0025914932910179,-0.025121985629653298
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Delta, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132779072094615,0.0014108597318604,-0.0118670474776011
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ogun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132779072094615,0.0021772074451037,-0.011100699764357801
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ondo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132779072094615,0.002696241109615,-0.0105816660998465
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Rivers, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132779072094615,0.001109247627907,-0.0121686595815545
+"Cropping and Herding with High Work Outmigration, Illéla, Tahoua, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.0008778012755311,0.0025524157464671,0.001674614470936
+"Cross river cocoa with oil palm, tubers, rice, and plantain, Cross River, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0277134789206712,0.000942897943041,-0.026770580977630198
+"Dessie Zuria, South Wello, Amhara, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,,0.1740338111732116,0.2512103599843103,0.0771765488110987
+"Eastern Agropastoral Sorghum, Halfa Aj Jadeedah, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Eastern Agropastoral Sorghum, Madeinat Kassala, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Eastern Agropastoral Sorghum, Reifi Gharb Kassala, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Eastern Agropastoral Sorghum, Reifi Kassla, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0522333760288643,0.4358943560987309,0.3836609800698666
+"Eastern Agropastoral Sorghum, Reifi Khashm Elgirba, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Eastern Agropastoral Sorghum, Reifi Nahr Atbara, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3366450533019449,0.32846867148524206
+"Eastern Agropastoral Sorghum, Sharg An Neel, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Eastern Arid Plateaus, Gitega, Burundi",2023-06-01,Burundi,3,50,0.0,0.0,0.0002651961789742,0.0077543019954965,0.0074891058165223005
+"Eastern Central Lowland Cassava Sorghum and Groundnut Zone, Dokolo, Northern, Uganda",2023-06-01,Uganda,3,50,0.0,0.0,0.0002643160053545,0.0037461933640801,0.0034818773587256
+"Eastern Pastoral, Bahri, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Eastern Pastoral, Jebel Awlia, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Eastern Pastoral, Khartoum, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Eastern Pastoral, Reifi Khashm Elgirba, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Eastern Pastoral, Sharg An Neel, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Flood-retreat Cultivation, Jebel Awlia, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Flood-retreat Cultivation, Um Durman, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0368496093276862,-0.10758710695483091
+"Ginger and turmeric with maize, sorghum, yams, and acha (Digitaria), Kaduna, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0264035207884817,0.0328669941516503,0.0064634733631686
+"Gonder Zuria, Central Gondar, Amhara, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,0.0,0.3073201411232732,0.0423278387748153,-0.26499230234845794
+"Guba Lafto, North Wello, Amhara, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,,0.5387880130772906,0.1025624951594798,-0.43622551791781083
+"Gumer, Guraghe, SNNPR, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,,0.0656267457282985,0.0229736821605477,-0.04265306356775081
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Bauchi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0097648338436499,-0.004723708987322099
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Plateau, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0129952026628385,0.0211119987698805,0.008116796107042
+"Humid Plateaus, Gitega, Burundi",2023-06-01,Burundi,3,50,0.0,0.0,0.0002651961789742,0.0077543019954965,0.0074891058165223005
+"Kafta Humera, Western, Tigray, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,,0.1190317862426675,0.5072983775803139,0.3882665913376464
+"Kakuma Refugee Camp, Kenya",2023-06-01,Kenya,3,50,0.0,,0.0183925235979049,0.6161264637775331,0.5977339401796282
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Batagarawa, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0472671028184346,0.0022208059464178,-0.045046296872016806
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Baure, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0210342261007584,0.0027951941868263,-0.0182390319139321
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Bindawa, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0210342261007584,0.0028617155567828,-0.0181725105439756
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Charanchi, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0210342261007584,0.0017720633193346,-0.0192621627814238
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Daura, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0013529333206119,-0.0131356095103601
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Dutsi, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1717558769088541,0.0050424274368826,-0.1667134494719715
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Ingawa, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.026889616294442,0.0012102576851936,-0.0256793586092484
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Jigawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104257069772156,-0.0525412750097246
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kaita, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0429107631392206,0.0023264584112141,-0.0405843047280065
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kankia, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0210342261007584,0.0018010288872147,-0.0192331972135437
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kano, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104620044966799,-0.0525049774902603
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Katsina, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104620044966799,-0.0525049774902603
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kurfi, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0111244617088901,-0.0518425202780501
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kusada, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104620044966799,-0.0525049774902603
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mai'Adua, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.4587871729901373,0.3209789370978445,-0.13780823589229285
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mani, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104620044966799,-0.0525049774902603
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mashi, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104620044966799,-0.0525049774902603
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Matazu, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.010175254543511,-0.0527917274434292
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Rimi, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.005301771616653,-0.0576652103702872
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Sandamu, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,1.0,0.0629669819869402,0.0096336720526456,-0.0533333099342946
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Zango, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0094662198514305,-0.0535007621355097
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Dandume, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.5163419808522459,0.2902719681550607,-0.22607001269718524
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Danja, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0429626646185882,0.01284495736205,-0.0301177072565382
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Funtua, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,1.0,0.4587871729901373,0.3034637552038111,-0.15532341778632625
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kaduna, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0166290055487549,-0.0463379764381853
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kafur, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,1.0,0.2034383556668027,0.0176033516225151,-0.1858350040442876
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kankara, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,1.0,0.0998454625288382,0.0205780934015667,-0.0792673691272715
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kano, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0104620044966799,-0.0525049774902603
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Malumfashi, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0629669819869402,0.0092636966766829,-0.0537032853102573
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Musawa, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1108170735472865,0.0214722973404336,-0.0893447762068529
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Sabuwa, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,1.0,0.1108170735472865,0.0185874019471956,-0.09222967160009089
+"Kasungu Lilongwe Plain, Dowa, Central, Malawi",2023-06-01,Malawi,3,50,0.0,0.0,0.0047284438991778,0.0063042774142077,0.0015758335150299002
+"Kolfe - Keran, Region 14, Addis Ababa, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,0.0,0.0330271449402873,0.0257002853468699,-0.0073268595934174
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Lagos, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0136504935594641,0.004423939045157,-0.0092265545143071
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Ogun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0136504935594641,0.00239630087362,-0.0112541926858441
+"Lakes Recessional Millet and Sorghum, Goundam, Tombouctou, Mali",2023-06-01,Mali,3,50,0.0,0.0,0.000265743963421,0.0018901587839475,0.0016244148205265
+"Lakeshore and Riverbank Fishing Zone, Dokolo, Northern, Uganda",2023-06-01,Uganda,3,50,0.0,0.0,0.0025987061013649,0.0105836813965424,0.0079849752951775
+"Lusulu, Lupane and Southern Gokwe Mixed Agriculture, Kwekwe Rural, Midlands, Zimbabwe",2023-06-01,Zimbabwe,3,50,0.0,0.0,0.0087257383393135,0.0067690000664912,-0.001956738272822299
+"Mid North Simsim Maize Cassava Zone, Dokolo, Northern, Uganda",2023-06-01,Uganda,3,50,0.0,0.0,0.0025987061013649,0.0105836813965424,0.0079849752951775
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Anambra, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0114412895902073,0.0067076308140005,-0.0047336587762068
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Benue, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0029811215660488,-0.0098973960793551
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Delta, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0020749653319483,-0.0108035523134556
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Demsa, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0628882575817558,0.0025536240145912,-0.0603346335671646
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Edo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0032127703263245,-0.009665747319079399
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Fufore, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0119080702964514,0.001683759799662,-0.0102243104967894
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Gombi, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0160368052858567,0.0019228513466746,-0.0141139539391821
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Guyuk, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0628882575817558,0.002962875546729,-0.0599253820350268
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kogi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0022571453624467,-0.0106213722829572
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kwara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0013758598376751,-0.0115026578077288
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Nasarawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0131357150461492,0.0036222978470838,-0.0095134171990654
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Niger, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0029811215660488,-0.0098973960793551
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Numan, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0628882575817558,0.002962875546729,-0.0599253820350268
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Taraba, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128785176454039,0.0037024177955464,-0.0091760998498575
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Yola North, Adamawa, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0718663497869618,0.0029600614390093,-0.0689062883479525
+"Nomadism and Trans-Saharan Trade, Goundam, Tombouctou, Mali",2023-06-01,Mali,3,50,0.0,0.0,0.000265743963421,0.0018901587839475,0.0016244148205265
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Chibok, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0380162232143928,0.0269301464255884,-0.011086076788804397
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Hawul, Borno, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0913144579712947,0.0101681776271614,-0.08114628034413329
+"North-east sahelian: millet, sesame, cowpeas, and livestock, Bauchi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0099234651096915,-0.0045650777212805
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Bauchi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.014488542830972,0.0099234651096915,-0.0045650777212805
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kaduna, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1010516102936943,0.0120565358299,-0.0889950744637943
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kano, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1889096411079484,0.0062820726553759,-0.1826275684525725
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Niger, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1941715340047846,0.4936802050207179,0.2995086710159333
+"North-west sorghum, maize and cotton with cross-border trade, Niger, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0166120709669421,0.0886494499298075,0.0720373789628654
+"North-west sorghum, maize, soybeans, and rice, Gusau, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.015154488858255,0.0121106280721997,-0.0030438607860553014
+"North-west sorghum, maize, soybeans, and rice, Niger, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0336543968490786,0.0878248326981724,0.0541704358490938
+"Northern Cattle and Cereal Farming, Kwekwe Rural, Midlands, Zimbabwe",2023-06-01,Zimbabwe,3,50,0.0,0.0,0.0190443989947158,0.0078741932593094,-0.0111702057354064
+"Northern Highland with Mixed Cropping, Alto Molocue, Zambezia, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0013924137340892,0.0077757014860156,0.006383287751926399
+"Northern Livestock, Goundam, Tombouctou, Mali",2023-06-01,Mali,3,50,0.0,0.0,0.000265743963421,0.0018901587839475,0.0016244148205265
+"Northern Riverine Small-scale Cultivation, Halfa Aj Jadeedah, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Northern Riverine Small-scale Cultivation, Reifi Nahr Atbara, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3366450533019449,0.32846867148524206
+"Not Zoned (Desert), Tchirozerine, Agadez, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.000247059446504,0.0026206561100034,0.0023735966634994
+"Ouagadougou peri-urban, Kadiogo, Centre, Burkina Faso",2023-06-01,Burkina Faso,3,50,0.0,0.0,0.0003976040508313,0.003875361677,0.0034777576261687
+"Ouagadougou peri-urban, Oubritenga, Plateau-Central, Burkina Faso",2023-06-01,Burkina Faso,3,50,0.0,0.0,0.0003976040508313,0.0039781809589339,0.0035805769081026
+"Rainfed Millet and Sorghum Belt, Illéla, Tahoua, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.0008778012755311,0.0025524157464671,0.001674614470936
+"Rainfed Millet and Sorghum Belt, Madaoua, Tahoua, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.0003095654948542,0.0043727358222165,0.0040631703273623
+"Rainfed Millet and Sorghum Belt, Magaria, Zinder, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.0011956842769089,0.0166329408316436,0.0154372565547347
+"Rainfed Sorghum Belt, Ag Geneina, West Darfur, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1623328875079419,0.4618334606171599,0.299500573109218
+"Rokero Camp, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1463600267233163,0.0718662916119872,-0.0744937351113291
+"SANAGA-MBAM PLAIN: cocoa, plantain, pineapple, market gardening, cassava, yellow yams, smallstock, poultry, Mbam et Kim, Centre, Cameroon",2023-06-01,Cameroon,3,50,0.0,0.0,0.000437409368558,0.0063196297538673,0.005882220385309301
+"Sokoto millet, cowpeas, groundnuts, and livestock, Kaura-Namoda, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.3460951665831646,0.122746748306016,-0.22334841827714857
+"Sokoto millet, cowpeas, groundnuts, and livestock, Wamako, Sokoto, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0913144579712947,0.0112054886806683,-0.0801089692906264
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bakura, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1104264471190734,0.0031966476065142,-0.1072297995125592
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bungudu, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1664702460111702,0.1412695866663122,-0.02520065934485799
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bursari, Yobe, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0737052427359104,0.0314307729353063,-0.042274469800604106
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Gusau, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.015154488858255,0.0152588743050845,0.00010438544682949899
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kafur, Katsina, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1827900099040532,0.0094349299735281,-0.1733550799305251
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kano, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1889096411079484,0.0062820726553759,-0.1826275684525725
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kaura-Namoda, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.3460951665831646,0.1178963438648879,-0.22819882271827668
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1889096411079484,0.0357356530072736,-0.15317398810067478
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kware, Sokoto, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0632722201163773,0.0082282334747992,-0.0550439866415781
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Silame, Sokoto, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0739138597240795,0.0080053789660828,-0.0659084807579967
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Talata Mafara, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.4607370558066762,0.3322054470253107,-0.1285316087813655
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tambuwal, Sokoto, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0276538558563561,0.0118887131098948,-0.0157651427464613
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tsafe, Zamfara, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.4607370558066762,0.2870152433164696,-0.17372181249020657
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Wamako, Sokoto, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.1827900099040532,0.0109226988740397,-0.1718673110300135
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Abia, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0124940411757092,0.000889794642155,-0.0116042465335542
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Akwa Ibom, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132843398762434,0.0020162120667734,-0.01126812780947
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Anambra, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132066509334977,0.003535611310203,-0.0096710396232947
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Imo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0131094633401476,0.0016047351006763,-0.0115047282394713
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Rivers, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0155595950981482,0.0004575679633427,-0.0151020271348055
+"South-east rice dominant with cassava, yams, and oil palm, Anambra, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0128376930238841,0.0033961078587468,-0.0094415851651373
+"South-east rice dominant with cassava, yams, and oil palm, Cross River, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0277134789206712,0.000942897943041,-0.026770580977630198
+"South-east rice dominant with cassava, yams, and oil palm, Ebonyi, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0136567226507749,0.0009777135885868,-0.0126790090621881
+"South-east rice dominant with cassava, yams, and oil palm, Enugu, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0119764015863794,0.0012435595206097,-0.0107328420657697
+"South-west cocoa with oil palm, tubers, and cereals, Ekiti, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0277134789206712,0.0005819776708867,-0.027131501249784497
+"South-west cocoa with oil palm, tubers, and cereals, Ondo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132066509334977,0.0027135822949601,-0.010493068638537599
+"South-west cocoa with oil palm, tubers, and cereals, Osun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0120600136203032,0.0010677987515501,-0.0109922148687531
+"South-west cocoa with oil palm, tubers, and cereals, Oyo, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0132843398762434,0.0015315599750223,-0.0117527799012211
+"South-west rice, cassava, and cattle with cross-border trade, Ogun, Nigeria",2023-06-01,Nigeria,3,50,0.0,0.0,0.0120294690940232,0.0027271280861881,-0.0093023410078351
+"Southeast Rainfed Semi-mechanized Agriculture, Reifi Kassla, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0522333760288643,0.4358943560987309,0.3836609800698666
+"Southeast Rainfed Semi-mechanized Agriculture, Reifi Wad Elhilaiw, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Southern Coastal Rishing, Manioc, and Maize, Boane, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0012675279228255,0.0066010455443968,0.0053335176215713
+"Southern Coastal Rishing, Manioc, and Maize, Cidade Da Matola, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0012572255355902,0.0061278565107246,0.004870630975134399
+"Southern Coastal Rishing, Manioc, and Maize, Cidade De Maputo, Maputo City, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0014849298682477,0.0058670506121611,0.0043821207439134
+"Southern Coastal Rishing, Manioc, and Maize, Manhiça, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0014849298682477,0.0058670506121611,0.0043821207439134
+"Southern Coastal Rishing, Manioc, and Maize, Marracuene, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0009006240263863,0.0045020993547351,0.0036014753283488
+"Southern Coastal Rishing, Manioc, and Maize, Matutuine, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0009006240263863,0.0045415213342625,0.0036408973078762004
+"Southern Highland Cattle and Mixed Cropping, Boane, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0012675279228255,0.0066010455443968,0.0053335176215713
+"Southern Highland Cattle and Mixed Cropping, Magude, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0011371851080744,0.0062261824525107,0.0050889973444363
+"Southern Highland Cattle and Mixed Cropping, Matutuine, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0009006240263863,0.0045415213342625,0.0036408973078762004
+"Southern Highland Cattle and Mixed Cropping, Moamba, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0009006240263863,0.0052509975945335,0.0043503735681472
+"Southern Highland Cattle and Mixed Cropping, Namaacha, Maputo, Mozambique",2023-06-01,Mozambique,3,50,0.0,0.0,0.0009006240263863,0.003977471197601,0.0030768471712146997
+"Southern Highlands, Gitega, Burundi",2023-06-01,Burundi,3,50,0.0,0.0,0.0002651961789742,0.0077543019954965,0.0074891058165223005
+"Southern Irrigated Cash Crops, Madaoua, Tahoua, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.0003095654948542,0.0043727358222165,0.0040631703273623
+"Southern Irrigated Cash Crops, Magaria, Zinder, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.0011956842769089,0.0166329408316436,0.0154372565547347
+"Southern Riverine Small/Medium-scale Cultivation, Bahri, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Southern Riverine Small/Medium-scale Cultivation, Jebel Awlia, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0677951054394122,0.014014403787988,-0.05378070165142419
+"Southern Riverine Small/Medium-scale Cultivation, Karrari, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Southern Riverine Small/Medium-scale Cultivation, Khartoum, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"Southern Riverine Small/Medium-scale Cultivation, Madeinat Kassala, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0081763818167028,0.3248168635091998,0.316640481692497
+"Southern Riverine Small/Medium-scale Cultivation, Reifi Kassla, Kassala, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.0522333760288643,0.4358943560987309,0.3836609800698666
+"Southern Riverine Small/Medium-scale Cultivation, Um Durman, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0368496093276862,-0.10758710695483091
+"Tenta, South Wello, Amhara, Ethiopia",2023-06-01,Ethiopia,3,50,0.0,,0.3361907676207022,0.3937452986485436,0.05755453102784136
+"Transhumant and Nomad Pastoralism, Tchirozerine, Agadez, Niger",2023-06-01,Niger,3,50,0.0,0.0,0.000247059446504,0.0026206561100034,0.0023735966634994
+"Urban, Chitungwiza, Harare, Zimbabwe",2023-06-01,Zimbabwe,3,50,0.0,0.0,0.0224033968262085,0.0117301717236986,-0.0106732251025099
+"Urban, Epworth, Harare, Zimbabwe",2023-06-01,Zimbabwe,3,50,0.0,0.0,0.005839965505381,0.0094091862564183,0.0035692207510372997
+"Urban, Harare Urban, Harare, Zimbabwe",2023-06-01,Zimbabwe,3,50,0.0,0.0,0.005839965505381,0.0094091862564183,0.0035692207510372997
+"Urban, Kwekwe Urban, Midlands, Zimbabwe",2023-06-01,Zimbabwe,3,50,0.0,0.0,0.0087257383393135,0.0067693182299279,-0.001956420109385599
+"West and Central Pastoral, Karrari, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0322207790078221,-0.112215937274695
+"West and Central Pastoral, Um Bada, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1657065771698885,0.0445941368868706,-0.12111244028301792
+"West and Central Pastoral, Um Durman, Khartoum, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1444367162825171,0.0368496093276862,-0.10758710695483091
+"Western Agropastoral Millet, Ag Geneina, West Darfur, Sudan",2023-06-01,Sudan,3,50,0.0,1.0,0.1623328875079419,0.4356098028389961,0.2732769153310542
+"Agropastoral midwest: rice, maize, pulses, Mandoto, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006371126556833,0.0004978884612563
+"Ankaratra: staple crops, horticulture, milk, Ambatolampy, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006371126556833,0.0004978884612563
+"Ankaratra: staple crops, horticulture, milk, Antanifotsy, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006371126556833,0.0004978884612563
+"Ankaratra: staple crops, horticulture, milk, Antsirabe I, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006371126556833,0.0004978884612563
+"Ankaratra: staple crops, horticulture, milk, Antsirabe II, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006371126556833,0.0004978884612563
+"Ankaratra: staple crops, horticulture, milk, Betafo, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006371126556833,0.0004978884612563
+"Ankaratra: staple crops, horticulture, milk, Faratsiho, Vakinankaratra, Madagascar",2023-10-01,Madagascar,4,50,0.0,0.0,0.000139224194427,0.0006418275586959,0.0005026033642689
+"Aïr Massif Irrigated Gardening, Tchirozerine, Agadez, Niger",2023-10-01,Niger,4,50,0.0,0.0,0.0008006700185985,0.0035225506730453,0.0027218806544468
+"Benue river sugar cane, rice, and sugar estate labor, Lamurde, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1123541123538819,0.0380862699454981,-0.0742678424083838
+"Benue river sugar cane, rice, and sugar estate labor, Taraba, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0493294799998175,-0.0677330935260838
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Bauchi, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.2088971279187962,0.0508870686526475,-0.1580100592661487
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Damaturu, Yobe, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0500112507585848,-0.1588858771602114
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Gombe, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0475022921153487,-0.1613948358034475
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jere, Borno, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0527971524189265,-0.1560999754998697
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jigawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0475674940936642,-0.161329633825132
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Konduga, Borno, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.57552681841183,0.4451518892881707,-0.13037492912365928
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Maiduguri, Borno, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0575646644242547,-0.1513324634945415
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Monguno, Borno, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.6990939739360226,0.4424564320942749,-0.2566375418417477
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Potiskum, Yobe, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.055227507952248,-0.1536696199665482
+"Cashews with oil palm, tubers, and maize, Abia, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1051401372580665,0.0076825645728807,-0.09745757268518579
+"Cashews with oil palm, tubers, and maize, Benue, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0639940521340317,-0.0530685213918696
+"Cashews with oil palm, tubers, and maize, Enugu, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0784206595145438,0.0105427005551556,-0.0678779589593882
+"Cashews with oil palm, tubers, and maize, Imo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0749091214337627,0.0038459740723315,-0.0710631473614312
+"Cashews with oil palm, tubers, and maize, Kogi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1130662671108354,0.0181569961936001,-0.09490927091723529
+"Cassava dominant with maize, yams, and tree-crops, Benue, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1170625735259013,0.0639940521340317,-0.0530685213918696
+"Cassava dominant with maize, yams, and tree-crops, Delta, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0091298901334925,-0.06218626118553891
+"Cassava dominant with maize, yams, and tree-crops, Edo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0073948412286118,0.0007081715755764,-0.006686669653035399
+"Cassava dominant with maize, yams, and tree-crops, Ekiti, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1119076307057243,0.1500231280855254,0.03811549737980109
+"Cassava dominant with maize, yams, and tree-crops, Kogi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1130662671108354,0.0181569961936001,-0.09490927091723529
+"Cassava dominant with maize, yams, and tree-crops, Kwara, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1116279495938391,0.0201264524883165,-0.09150149710552259
+"Cassava dominant with maize, yams, and tree-crops, Ogun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0120580302474062,0.0008082505167437,-0.0112497797306625
+"Cassava dominant with maize, yams, and tree-crops, Ondo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085349987005238,0.0037150882432494,-0.004819910457274401
+"Cassava dominant with maize, yams, and tree-crops, Osun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085349987005238,0.0024367720421101,-0.0060982266584137
+"Cassava dominant with maize, yams, and tree-crops, Oyo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1595395123547947,0.0375245958094079,-0.12201491654538679
+"Central Agropastoral, Fitri, Batha, Chad",2023-10-01,Chad,4,50,0.0,0.0,0.0134569282191148,0.0195742606146148,0.0061173323955000004
+"Central Agropastoral, N'Djamena, N'Djamena, Chad",2023-10-01,Chad,4,50,0.0,0.0,0.0078063803698929,0.0292297763581969,0.021423395988304002
+"Central Highlands, High Potential Zone, Embakasi Central, Nairobi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.2254436472867963,0.0417710633495753,-0.183672583937221
+"Central Highlands, High Potential Zone, Embakasi East, Nairobi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.1358275032644373,0.0618213049144743,-0.074006198349963
+"Central Highlands, High Potential Zone, Embakasi North, Nairobi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.1358275032644373,0.0746106102936303,-0.061216892970807
+"Central Highlands, High Potential Zone, Embakasi South, Nairobi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.1358275032644373,0.058992719254049,-0.07683478401038829
+"Central Highlands, High Potential Zone, Embakasi West, Nairobi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.1358275032644373,0.0835539242704941,-0.05227357899394319
+"Central Highlands, High Potential Zone, Kikuyu, Kiambu, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.1358275032644373,0.1186853188657773,-0.01714218439866
+"Central Highlands, High Potential Zone, Starehe, Nairobi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.1358275032644373,0.0758865317504937,-0.05994097151394359
+"Central Irrigated Schemes, Halfa Aj Jadeedah, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Central Irrigated Schemes, Reifi Nahr Atbara, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.243089174545873,0.1242021190487495
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Bauchi, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.2088971279187962,0.0508870686526475,-0.1580100592661487
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Gombi, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0154058689982623,-0.055910282320769104
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Kano, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1505776333572037,0.0169452181579751,-0.1336324151992286
+"Central yams and maize belt, with cassava, rice, and soybeans, Benue, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0639940521340317,-0.0530685213918696
+"Central yams and maize belt, with cassava, rice, and soybeans, Ekiti, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1119076307057243,0.1500231280855254,0.03811549737980109
+"Central yams and maize belt, with cassava, rice, and soybeans, Federal Capital Territory, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0387243167363268,0.0278650219887716,-0.0108592947475552
+"Central yams and maize belt, with cassava, rice, and soybeans, Kogi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1130662671108354,0.0181569961936001,-0.09490927091723529
+"Central yams and maize belt, with cassava, rice, and soybeans, Kwara, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1116279495938391,0.0201264524883165,-0.09150149710552259
+"Central yams and maize belt, with cassava, rice, and soybeans, Nasarawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0403213745878949,-0.1685757533309013
+"Central yams and maize belt, with cassava, rice, and soybeans, Ogun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0120580302474062,0.0008082505167437,-0.0112497797306625
+"Central yams and maize belt, with cassava, rice, and soybeans, Osun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085349987005238,0.0024367720421101,-0.0060982266584137
+"Central yams and maize belt, with cassava, rice, and soybeans, Oyo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1595395123547947,0.0375245958094079,-0.12201491654538679
+"Cheringoma and Muanza Maize and Cassava, Cheringoma, Sofala, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0135444253254241,0.0153814909032546,0.001837065577830501
+"Cheringoma and Muanza Maize and Cassava, Muanza, Sofala, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0135444253254241,0.0153814909032546,0.001837065577830501
+"Citrus fruits with tubers, cereals, soybeans, and groundnuts, Benue, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0639940521340317,-0.0530685213918696
+"Coastal Marginal Agricultural Mixed Farming Zone, Rabai, Kilifi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.0217425302983474,0.0959725963626973,0.0742300660643499
+"Coastal Medium Potential Farming Zone, Rabai, Kilifi, Kenya",2023-10-01,Kenya,4,50,0.0,0.0,0.0217425302983474,0.0959725963626973,0.0742300660643499
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Akwa Ibom, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1051401372580665,0.0219086919495975,-0.08323144530846899
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Anambra, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0084479075222347,-0.0628682437967967
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Bayelsa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0123137253081983,0.0037165449384712,-0.008597180369727099
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Cross River, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1192764963182473,0.0320700707207112,-0.08720642559753611
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Delta, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0101197633701772,-0.06119638794885421
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ogun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0055962768912737,-0.0657198744277577
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ondo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0045702296486257,-0.0667459216704057
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Rivers, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0096146721870625,-0.061701479131968905
+"Cross river cocoa with oil palm, tubers, rice, and plantain, Cross River, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1192764963182473,0.025944269401681,-0.0933322269165663
+"Eastern Agropastoral Sorghum, Halfa Aj Jadeedah, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Eastern Agropastoral Sorghum, Madeinat Kassala, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Eastern Agropastoral Sorghum, Reifi Gharb Kassala, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Eastern Agropastoral Sorghum, Reifi Khashm Elgirba, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Eastern Agropastoral Sorghum, Reifi Nahr Atbara, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.243089174545873,0.1242021190487495
+"Eastern Arid Plateaus, Gitega, Burundi",2023-10-01,Burundi,4,50,0.0,0.0,0.0002223459495243,0.0020309108186568,0.0018085648691324998
+"Eastern Central Lowland Cassava Sorghum and Groundnut Zone, Dokolo, Northern, Uganda",2023-10-01,Uganda,4,50,0.0,0.0,0.0002283059493272,0.0024551512868415,0.0022268453375143
+"Eastern Kalahari Sandveld Communal, Kwekwe Rural, Midlands, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,1.0,0.0161990734907626,0.1890380937292991,0.1728390202385365
+"Eastern Pastoral, Reifi Khashm Elgirba, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Gonder Zuria, Central Gondar, Amhara, Ethiopia",2023-10-01,Ethiopia,4,50,0.0,0.0,0.067697523273843,0.1055164751592546,0.037818951885411595
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Bauchi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0344680323200436,-0.17442909559875258
+"Humid Plateaus, Gitega, Burundi",2023-10-01,Burundi,4,50,0.0,0.0,0.0002223459495243,0.0020309108186568,0.0018085648691324998
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Batagarawa, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.11504539561589,0.0582567340187789,-0.0567886615971111
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Baure, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.11504539561589,0.110009747666334,-0.005035647949555994
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Bindawa, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.3943281903474177,0.1851539639146324,-0.20917422643278527
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Charanchi, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.11504539561589,0.1095117467222363,-0.005533648893653695
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Daura, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1552315185345704,0.1041540555959111,-0.05107746293865931
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Dutsi, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.16729001463169,0.0363247435979238,-0.1309652710337662
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Ingawa, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1552315185345704,0.0570630234419474,-0.098168495092623
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Jigawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1290413444833547,-0.040017394425655495
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kaita, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1152401931897599,0.1281763353515114,0.012936142161751499
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kankia, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1834282647233847,0.0996690960643929,-0.08375916865899179
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kano, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1318207444397399,-0.037237994469270286
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Katsina, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1318207444397399,-0.037237994469270286
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kurfi, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.0834212396400516,-0.08563749926895858
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kusada, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1038140491399908,-0.06524468976901938
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mai'Adua, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.4792155734983734,0.7469713097214584,0.267755736223085
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mani, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1362819567957157,-0.03277678211329449
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mashi, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1247143553110673,-0.04434438359794289
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Matazu, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1813656558260676,0.012306916917057403
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Rimi, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.0864768902946905,-0.08258184861431969
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Sandamu, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1690587389090102,0.1318207444397399,-0.037237994469270286
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Zango, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1381769854421551,-0.030881753466855094
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Bakori, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.6739184624114031,0.552015010312799,-0.12190345209860409
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Danja, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.116804515026532,0.0546706554680797,-0.0621338595584523
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Funtua, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1756096700948052,0.6894631843556842,0.513853514260879
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kaduna, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.0348698198032033,-0.13418891910580688
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kafur, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1181768702396461,0.2041546188086382,0.0859777485689921
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kano, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.1318207444397399,-0.037237994469270286
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Malumfashi, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1690587389090102,0.2050898485459616,0.036031109636951414
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Musawa, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2237852355203119,0.277080983771746,0.0532957482514341
+"Kasungu Lilongwe Plain, Dowa, Central, Malawi",2023-10-01,Malawi,4,50,0.0,0.0,0.0001848285081968,0.0029534742043207,0.0027686456961239
+"Kolfe - Keran, Region 14, Addis Ababa, Ethiopia",2023-10-01,Ethiopia,4,50,0.0,0.0,0.0319078654858788,0.0502838939616384,0.018376028475759594
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Lagos, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085530603579195,0.0052111403224367,-0.0033419200354828007
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Ogun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085530603579195,0.0051385943135905,-0.003414466044329001
+"Lakes Recessional Millet and Sorghum, Goundam, Tombouctou, Mali",2023-10-01,Mali,4,50,0.0,0.0,0.0015516553128784,0.0028210648864341,0.0012694095735557
+"Lakeshore and Riverbank Fishing Zone, Dokolo, Northern, Uganda",2023-10-01,Uganda,4,50,0.0,0.0,0.0021544894391628,0.0067435042380546,0.004589014798891801
+"Lusulu, Lupane and Southern Gokwe Mixed Agriculture, Kwekwe Rural, Midlands, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,0.0,0.0005933627856705,0.0043784070579877,0.0037850442723171996
+"Mid North Simsim Maize Cassava Zone, Dokolo, Northern, Uganda",2023-10-01,Uganda,4,50,0.0,0.0,0.0021544894391628,0.0067435042380546,0.004589014798891801
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Anambra, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1116279495938391,0.020537373830958,-0.0910905757628811
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Benue, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1170625735259013,0.0634265919956835,-0.0536359815302178
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Delta, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0563621472941903,-0.060700426231711
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Demsa, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1123541123538819,0.0373514531895393,-0.0750026591643426
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Edo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0057971240045255,-0.11126544952137579
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Fufore, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1119076307057243,0.0576066979651337,-0.054300932740590606
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Gombi, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1210032908978282,0.0272424627106385,-0.0937608281871897
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Guyuk, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1123541123538819,0.0435669936536454,-0.0687871187002365
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kogi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0672700001441894,-0.04979257338171189
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kwara, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0471767456556452,-0.0698858278702561
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Nasarawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0574670904860371,0.0167495300931928,-0.0407175603928443
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Niger, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0634265919956835,-0.0536359815302178
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Taraba, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1170625735259013,0.0445031126822399,-0.0725594608436614
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Yola North, Adamawa, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1595395123547947,0.0562252814365901,-0.10331423091820459
+"Nomadism and Trans-Saharan Trade, Goundam, Tombouctou, Mali",2023-10-01,Mali,4,50,0.0,0.0,0.0015516553128784,0.0028210648864341,0.0012694095735557
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Hawul, Borno, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1358671594391173,0.0198670425421313,-0.11600011689698601
+"North-east sahelian: millet, sesame, cowpeas, and livestock, Bauchi, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.2088971279187962,0.0508870686526475,-0.1580100592661487
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Bauchi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2088971279187962,0.0508870686526475,-0.1580100592661487
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kaduna, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1127585415454615,0.041683660500847,-0.0710748810446145
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kano, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1505776333572037,0.0169452181579751,-0.1336324151992286
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Niger, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1043268972453907,0.3589730069143697,0.254646109668979
+"North-west sorghum, maize and cotton with cross-border trade, Niger, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0510409107499165,0.1504327305526056,0.09939181980268909
+"North-west sorghum, maize, soybeans, and rice, Gusau, Zamfara, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0555262897467871,0.1878466427315343,0.1323203529847472
+"North-west sorghum, maize, soybeans, and rice, Niger, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.066155183308254,0.1585917544801029,0.0924365711718489
+"Northern Cattle and Cereal Farming, Kwekwe Rural, Midlands, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,0.0,0.0010912042835953,0.020693535677996,0.0196023313944007
+"Northern Highland with Mixed Cropping, Alto Molocue, Zambezia, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.000509544329872,0.0013554556048887,0.0008459112750167001
+"Northern Livestock, Goundam, Tombouctou, Mali",2023-10-01,Mali,4,50,0.0,0.0,0.0015516553128784,0.0028210648864341,0.0012694095735557
+"Northern Riverine Small-scale Cultivation, Halfa Aj Jadeedah, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Northern Riverine Small-scale Cultivation, Reifi Nahr Atbara, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.243089174545873,0.1242021190487495
+"Not Zoned (Desert), Tchirozerine, Agadez, Niger",2023-10-01,Niger,4,50,0.0,0.0,0.0008006700185985,0.0035225506730453,0.0027218806544468
+"Ouagadougou peri-urban, Kadiogo, Centre, Burkina Faso",2023-10-01,Burkina Faso,4,50,0.0,0.0,0.0010195444170212,0.004472441021669,0.0034528966046477997
+"Ouagadougou peri-urban, Oubritenga, Plateau-Central, Burkina Faso",2023-10-01,Burkina Faso,4,50,0.0,0.0,0.0010195444170212,0.0041420658249953,0.0031225214079741
+"Rainfed Millet and Sorghum Belt, Madaoua, Tahoua, Niger",2023-10-01,Niger,4,50,0.0,0.0,0.0075363074899132,0.0288210378264544,0.0212847303365412
+"SANAGA-MBAM PLAIN: cocoa, plantain, pineapple, market gardening, cassava, yellow yams, smallstock, poultry, Mbam et Kim, Centre, Cameroon",2023-10-01,Cameroon,4,50,0.0,0.0,0.0004049680554397,0.0046893388014314,0.0042843707459917
+"Sokoto millet, cowpeas, groundnuts, and livestock, Kaura-Namoda, Zamfara, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.4156568062766956,0.1635441226802332,-0.25211268359646244
+"Sokoto millet, cowpeas, groundnuts, and livestock, Wamako, Sokoto, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.4189712673082251,0.0204582751096994,-0.3985129921985257
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bungudu, Zamfara, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.2603404299760886,0.3796002729825359,0.11925984300644732
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Gusau, Zamfara, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0555262897467871,0.1376640806106655,0.08213779086387842
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kafur, Katsina, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0891477296390075,0.0885350790840408,-0.00061265055496669
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kano, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1505776333572037,0.0169452181579751,-0.1336324151992286
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kaura-Namoda, Zamfara, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.4156568062766956,0.207621077143743,-0.2080357291329526
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1505776333572037,0.013534440522593,-0.1370431928346107
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kware, Sokoto, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1380739797077341,0.0186095073357721,-0.119464472371962
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Silame, Sokoto, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.16729001463169,0.0179194822573129,-0.14937053237437709
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Talata Mafara, Zamfara, Nigeria",2023-10-01,Nigeria,4,50,0.0,1.0,0.1756096700948052,0.2890312145214869,0.1134215444266817
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Wamako, Sokoto, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.2027217916173838,0.0317244318779079,-0.17099735973947588
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Abia, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0523275310354552,0.0068336779579981,-0.0454938530774571
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Akwa Ibom, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0120580302474062,0.0018396406805168,-0.010218389566889401
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Anambra, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0123846249160276,0.0030030305354917,-0.0093815943805359
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Imo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0073948412286118,0.0012578002081008,-0.006137041020511
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Rivers, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0061600512504238,0.0014845629549667,-0.0046754882954571
+"South-east rice dominant with cassava, yams, and oil palm, Anambra, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0713161513190314,0.0063425675259292,-0.06497358379310221
+"South-east rice dominant with cassava, yams, and oil palm, Cross River, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1192764963182473,0.025944269401681,-0.0933322269165663
+"South-east rice dominant with cassava, yams, and oil palm, Ebonyi, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1095752508037477,0.0449634606871887,-0.06461179011655901
+"South-east rice dominant with cassava, yams, and oil palm, Enugu, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0784206595145438,0.0105427005551556,-0.0678779589593882
+"South-west cocoa with oil palm, tubers, and cereals, Ekiti, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1119076307057243,0.1500231280855254,0.03811549737980109
+"South-west cocoa with oil palm, tubers, and cereals, Ondo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085349987005238,0.0037150882432494,-0.004819910457274401
+"South-west cocoa with oil palm, tubers, and cereals, Osun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0085349987005238,0.0024367720421101,-0.0060982266584137
+"South-west cocoa with oil palm, tubers, and cereals, Oyo, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.1595395123547947,0.0375245958094079,-0.12201491654538679
+"South-west rice, cassava, and cattle with cross-border trade, Ogun, Nigeria",2023-10-01,Nigeria,4,50,0.0,0.0,0.0120580302474062,0.0008082505167437,-0.0112497797306625
+"Southeast Rainfed Semi-mechanized Agriculture, Reifi Wad Elhilaiw, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Southern Coastal Rishing, Manioc, and Maize, Boane, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0011255419940636,0.0056042305074591,0.0044786885133954995
+"Southern Coastal Rishing, Manioc, and Maize, Cidade Da Matola, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.001007665160647,0.0049703520669588,0.0039626869063118
+"Southern Coastal Rishing, Manioc, and Maize, Cidade De Maputo, Maputo City, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0010304049385984,0.005021359703845,0.0039909547652466
+"Southern Coastal Rishing, Manioc, and Maize, Manhiça, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0010304049385984,0.005021359703845,0.0039909547652466
+"Southern Coastal Rishing, Manioc, and Maize, Marracuene, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0004731984882293,0.0041128034870487,0.0036396049988194
+"Southern Coastal Rishing, Manioc, and Maize, Matutuine, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0004731984882293,0.0040501312832181,0.0035769327949888
+"Southern Highland Cattle and Mixed Cropping, Boane, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0011255419940636,0.0056042305074591,0.0044786885133954995
+"Southern Highland Cattle and Mixed Cropping, Magude, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.001042793651338,0.0043925664373129,0.0033497727859748997
+"Southern Highland Cattle and Mixed Cropping, Matutuine, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0004731984882293,0.0040501312832181,0.0035769327949888
+"Southern Highland Cattle and Mixed Cropping, Moamba, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0004731984882293,0.0037552173753384,0.0032820188871091
+"Southern Highland Cattle and Mixed Cropping, Namaacha, Maputo, Mozambique",2023-10-01,Mozambique,4,50,0.0,0.0,0.0004731984882293,0.003990351105667,0.0035171526174377
+"Southern Highlands, Gitega, Burundi",2023-10-01,Burundi,4,50,0.0,0.0,0.0002223459495243,0.0020309108186568,0.0018085648691324998
+"Southern Irrigated Cash Crops, Madaoua, Tahoua, Niger",2023-10-01,Niger,4,50,0.0,0.0,0.0075363074899132,0.0288210378264544,0.0212847303365412
+"Southern Riverine Small/Medium-scale Cultivation, Madeinat Kassala, Kassala, Sudan",2023-10-01,Sudan,4,50,0.0,1.0,0.1188870554971235,0.2398493630462257,0.1209623075491022
+"Transhumant and Nomad Pastoralism, Tchirozerine, Agadez, Niger",2023-10-01,Niger,4,50,0.0,0.0,0.0008006700185985,0.0035225506730453,0.0027218806544468
+"Urban, Chitungwiza, Harare, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,0.0,0.0006587055142487,0.0024839862284427,0.0018252807141940003
+"Urban, Epworth, Harare, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,0.0,0.0024657987341264,0.0083450711475575,0.0058792724134311
+"Urban, Harare Urban, Harare, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,0.0,0.0024657987341264,0.0083450711475575,0.0058792724134311
+"Urban, Kwekwe Urban, Midlands, Zimbabwe",2023-10-01,Zimbabwe,4,50,0.0,0.0,0.0005933627856705,0.0045077491299724,0.0039143863443019
+"Agropastoral midwest: rice, maize, pulses, Mandoto, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0005872546208859,0.0013598572510437,0.0007726026301578
+"Ankaratra: staple crops, horticulture, milk, Ambatolampy, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0005872546208859,0.0013598572510437,0.0007726026301578
+"Ankaratra: staple crops, horticulture, milk, Antanifotsy, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0006255719507371,0.0013598572510437,0.0007342853003066001
+"Ankaratra: staple crops, horticulture, milk, Antsirabe I, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0005872546208859,0.0013598572510437,0.0007726026301578
+"Ankaratra: staple crops, horticulture, milk, Antsirabe II, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0005872546208859,0.0013598572510437,0.0007726026301578
+"Ankaratra: staple crops, horticulture, milk, Betafo, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0006255719507371,0.0013598572510437,0.0007342853003066001
+"Ankaratra: staple crops, horticulture, milk, Faratsiho, Vakinankaratra, Madagascar",2024-02-01,Madagascar,5,50,0.0,0.0,0.0005872546208859,0.0013598572510437,0.0007726026301578
+"Aïr Massif Irrigated Gardening, Tchirozerine, Agadez, Niger",2024-02-01,Niger,5,50,0.0,0.0,0.0007857302974958,0.0019692576970615,0.0011835273995657
+"Benue river sugar cane, rice, and sugar estate labor, Lamurde, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0118593207990422,0.008029008598111,-0.0038303122009311994
+"Benue river sugar cane, rice, and sugar estate labor, Taraba, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0047331681786764,-0.0054816444310447
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Bauchi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.011314068507176,0.0019426461834145987
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Damaturu, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0153230133618517,0.005951591038090299
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fika, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2007179394983064,0.0688993757343634,-0.13181856376394302
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Fune, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2007179394983064,0.0628871822245299,-0.13783075727377653
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Gombe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0119000985342116,0.0025286762104501995
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jakusko, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2007179394983064,0.0723711375974271,-0.12834680190087933
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jere, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0118828696885244,0.0025114473647629993
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Jigawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0093167584849838,-5.466383877760113e-05
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Konduga, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2007179394983064,0.0873878104118134,-0.11333012908649301
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Kukawa, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.5010967504604479,0.1718922523988412,-0.3292044980616067
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Maiduguri, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0112238400167335,0.0018524176929721001
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Monguno, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2007179394983064,0.070217680193433,-0.1305002593048734
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Nangere, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2033710156921125,0.0852748244221588,-0.1180961912699537
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Potiskum, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.011314068507176,0.0019426461834145987
+"Borno-Yobe-Bauchi millet, cowpeas, groundnuts, and sesame, Tarmuwa, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2033710156921125,0.0944144944968093,-0.10895652119530319
+"Cashews with oil palm, tubers, and maize, Abia, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0089218347822004,0.0009460795430834,-0.007975755239117
+"Cashews with oil palm, tubers, and maize, Benue, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.005909121540358,-0.0043056910693631
+"Cashews with oil palm, tubers, and maize, Enugu, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0091069368420673,0.0020736797008158,-0.007033257141251501
+"Cashews with oil palm, tubers, and maize, Imo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0141931237414387,0.0003969186564786,-0.0137962050849601
+"Cashews with oil palm, tubers, and maize, Kogi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0049367384717458,0.0021654841516872,-0.0027712543200585998
+"Cassava dominant with maize, yams, and tree-crops, Benue, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.005909121540358,-0.0043056910693631
+"Cassava dominant with maize, yams, and tree-crops, Delta, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0008695053577406,-0.0036924283506127005
+"Cassava dominant with maize, yams, and tree-crops, Edo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0003822898058584,-0.0041796439024949
+"Cassava dominant with maize, yams, and tree-crops, Ekiti, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0117581051534024,0.0014342861489203,-0.0103238190044821
+"Cassava dominant with maize, yams, and tree-crops, Kogi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0049367384717458,0.0021654841516872,-0.0027712543200585998
+"Cassava dominant with maize, yams, and tree-crops, Kwara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.000973411549626,-0.0035885221587273
+"Cassava dominant with maize, yams, and tree-crops, Ogun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0042326774533031,0.0005311437915283,-0.0037015336617748
+"Cassava dominant with maize, yams, and tree-crops, Ondo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0044472480657648,0.000656682277317,-0.0037905657884477998
+"Cassava dominant with maize, yams, and tree-crops, Osun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0044472480657648,0.0031612844715164,-0.0012859635942483998
+"Cassava dominant with maize, yams, and tree-crops, Oyo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045698586929672,0.0008114482624582,-0.0037584104305089998
+"Central Agropastoral, Fitri, Batha, Chad",2024-02-01,Chad,5,50,0.0,0.0,0.0057586787851457,0.0506816647543907,0.044922985969244995
+"Central Agropastoral, N'Djamena, N'Djamena, Chad",2024-02-01,Chad,5,50,0.0,0.0,0.0038992615236682,0.0201001815642944,0.0162009200406262
+"Central Highlands, High Potential Zone, Embakasi Central, Nairobi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.202241395464111,0.0277493396229328,-0.1744920558411782
+"Central Highlands, High Potential Zone, Embakasi East, Nairobi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0973720291043644,0.0360555338488797,-0.0613164952554847
+"Central Highlands, High Potential Zone, Embakasi North, Nairobi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0973720291043644,0.0453411630957915,-0.05203086600857291
+"Central Highlands, High Potential Zone, Embakasi South, Nairobi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0973720291043644,0.0349226066391583,-0.06244942246520611
+"Central Highlands, High Potential Zone, Embakasi West, Nairobi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0973720291043644,0.0447667746914449,-0.05260525441291951
+"Central Highlands, High Potential Zone, Starehe, Nairobi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0973720291043644,0.0284089030576078,-0.06896312604675661
+"Central Irrigated Schemes, Halfa Aj Jadeedah, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Central Irrigated Schemes, Reifi Nahr Atbara, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Bauchi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.011314068507176,0.0019426461834145987
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Gombi, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0141931237414387,0.0060219603695328,-0.0081711633719059
+"Central sorghum, maize, groundnuts, cowpeas, and sesame, Kano, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101438621335477,0.0086426723211362,-0.001501189812411501
+"Central yams and maize belt, with cassava, rice, and soybeans, Benue, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.005909121540358,-0.0043056910693631
+"Central yams and maize belt, with cassava, rice, and soybeans, Ekiti, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0117581051534024,0.0014342861489203,-0.0103238190044821
+"Central yams and maize belt, with cassava, rice, and soybeans, Federal Capital Territory, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0312294943030402,0.0046611201581289,-0.0265683741449113
+"Central yams and maize belt, with cassava, rice, and soybeans, Kaduna, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.6105733734597184,0.2680979654448379,-0.3424754080148805
+"Central yams and maize belt, with cassava, rice, and soybeans, Kogi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0049367384717458,0.0021654841516872,-0.0027712543200585998
+"Central yams and maize belt, with cassava, rice, and soybeans, Kwara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.000973411549626,-0.0035885221587273
+"Central yams and maize belt, with cassava, rice, and soybeans, Nasarawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0097334842824317,0.003177220945329,-0.0065562633371027
+"Central yams and maize belt, with cassava, rice, and soybeans, Niger, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.6019812797728205,0.3824730417701837,-0.21950823800263675
+"Central yams and maize belt, with cassava, rice, and soybeans, Ogun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0042326774533031,0.0005311437915283,-0.0037015336617748
+"Central yams and maize belt, with cassava, rice, and soybeans, Osun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0044472480657648,0.0031612844715164,-0.0012859635942483998
+"Central yams and maize belt, with cassava, rice, and soybeans, Oyo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045698586929672,0.0008114482624582,-0.0037584104305089998
+"Cheringoma and Muanza Maize and Cassava, Cheringoma, Sofala, Mozambique",2024-02-01,Mozambique,5,50,0.0,1.0,0.0096566253833409,0.0118193752423008,0.0021627498589599
+"Cheringoma and Muanza Maize and Cassava, Muanza, Sofala, Mozambique",2024-02-01,Mozambique,5,50,0.0,1.0,0.0096566253833409,0.0118193752423008,0.0021627498589599
+"Citrus fruits with tubers, cereals, soybeans, and groundnuts, Benue, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.005909121540358,-0.0043056910693631
+"Coastal Marginal Agricultural Mixed Farming Zone, Rabai, Kilifi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0321076676672507,0.0121994949217232,-0.0199081727455275
+"Coastal Medium Potential Farming Zone, Rabai, Kilifi, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.0321076676672507,0.0121994949217232,-0.0199081727455275
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Akwa Ibom, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0016723643640409,-0.007699057959720501
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Anambra, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0012374094037052,-0.0033245243046481003
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Bayelsa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0013110154813343,-0.003250918227019
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Cross River, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.010780770952072,0.001956227286208,-0.008824543665864
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Delta, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0012545944746788,-0.0033073392336745
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ogun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0005208679619924,-0.0040410657463609
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Ondo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0008121314307191,-0.0037498022776342003
+"Coastal strip and Niger Delta: fishing, cassava, plantain, oil palm, and rubber, Rivers, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.000696488138914,-0.0038654455694393003
+"Cross river cocoa with oil palm, tubers, rice, and plantain, Cross River, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.010780770952072,0.0049653656820431,-0.0058154052700288995
+"Eastern Agropastoral Sorghum, Halfa Aj Jadeedah, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Eastern Agropastoral Sorghum, Madeinat Kassala, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Eastern Agropastoral Sorghum, Reifi Gharb Kassala, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Eastern Agropastoral Sorghum, Reifi Nahr Atbara, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Eastern Arid Plateaus, Gitega, Burundi",2024-02-01,Burundi,5,50,0.0,0.0,0.0005752110886132,0.0043335656568347,0.0037583545682214996
+"Eastern Central Lowland Cassava Sorghum and Groundnut Zone, Dokolo, Northern, Uganda",2024-02-01,Uganda,5,50,0.0,0.0,0.0005901038197116,0.0080265318715357,0.0074364280518241
+"Ginger and turmeric with maize, sorghum, yams, and acha (Digitaria), Kaduna, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.2906154385598762,0.0612432070038684,-0.2293722315560078
+"Gonder Zuria, Central Gondar, Amhara, Ethiopia",2024-02-01,Ethiopia,5,50,0.0,0.0,0.0956274199064504,0.1261384594091702,0.0305110395027198
+"Guba Lafto, North Wollo, Amhara, Ethiopia",2024-02-01,Ethiopia,5,50,0.0,0.0,0.1140518247368464,0.0506462144641638,-0.0634056102726826
+"Gumer, Gurage, Central Ethiopia, Ethiopia",2024-02-01,Ethiopia,5,50,0.0,0.0,0.2507296540527967,0.0417141825341177,-0.209015471518679
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Bauchi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.0042830704221767,-0.005088351901584701
+"High plateau Irish potatoes, maize, acha (Digitaria), and livestock, Plateau, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1024353316026473,0.0221535469717425,-0.0802817846309048
+"Humid Plateaus, Gitega, Burundi",2024-02-01,Burundi,5,50,0.0,0.0,0.0005752110886132,0.0043335656568347,0.0037583545682214996
+"Kafta Humera, West Tigray, Tigray, Ethiopia",2024-02-01,Ethiopia,5,50,0.0,0.0,0.0534186176089499,0.0465674614661451,-0.0068511561428048
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Batagarawa, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101146108988178,0.0065559972605016,-0.003558613638316199
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Baure, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.010780770952072,0.0054087134047472,-0.0053720575473248
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Bindawa, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101932497358632,0.0038427443041941,-0.0063505054316691
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Charanchi, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.010780770952072,0.0061241646718961,-0.0046566062801759
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Daura, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101932497358632,0.0050397990497562,-0.005153450686107
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Dutsi, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0123305842910511,0.0066725031832025,-0.0056580811078486
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Ingawa, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0097334842824317,0.0054304225954357,-0.004303061686996
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Jigawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0067549820001708,-0.0162423595016416
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kaita, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0150903987354348,0.0066474513572306,-0.0084429473782042
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kankia, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093788286906303,0.0049949613881939,-0.0043838673024364
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kano, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0094511539949841,-0.013546187506828301
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Katsina, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0094511539949841,-0.013546187506828301
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kurfi, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0093408638262335,-0.013656477675578902
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Kusada, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0098891875709556,-0.013108153930856802
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mai'Adua, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1654252454251248,0.046991891731956,-0.11843335369316879
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mani, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0094816230605538,-0.013515718441258602
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Mashi, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0094816230605538,-0.013515718441258602
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Matazu, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0081295781532529,-0.014867763348559502
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Rimi, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0134287106421506,-0.009568630859661802
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Sandamu, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,1.0,0.0229973415018124,0.0094511539949841,-0.013546187506828301
+"Kano-Katsina sahelian: millet, sorghum, sesame, and livestock, Zango, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.009144489791145,-0.013852851710667401
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Bakori, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.4601478434423383,0.4367807017912206,-0.023367141651117695
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Dandume, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1746296336899214,0.1077730049587484,-0.066856628731173
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Danja, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0347990953009382,0.0210298690906083,-0.013769226210329902
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Funtua, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,1.0,0.2906154385598762,0.1164544785719924,-0.1741609599878838
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kaduna, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0077312011888035,-0.015266140313008901
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kafur, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,1.0,0.0745826773362308,0.044254261401893,-0.030328415934337792
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kankara, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,1.0,0.1584339737204099,0.049212887765016,-0.1092210859553939
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Kano, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0094511539949841,-0.013546187506828301
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Malumfashi, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0229973415018124,0.0037467814608733,-0.019250560040939103
+"Kano-Katsina sudanian: sorghum, maize, rice, and groundnuts, Musawa, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0489486121513057,0.0139032514985039,-0.035045360652801796
+"Kasungu Lilongwe Plain, Dowa, Central, Malawi",2024-02-01,Malawi,5,50,0.0,0.0,0.0076057877640115,0.0009846773478443,-0.0066211104161672
+"Kolfe - Keran, Region 14, Addis Ababa, Ethiopia",2024-02-01,Ethiopia,5,50,0.0,0.0,0.1242636722745385,0.1254072088214361,0.001143536546897611
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Lagos, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0046443371589375,0.0010880421213812,-0.0035562950375563
+"Lagos Peri-urban: fishing, poultry, piggeries, market gardening, and coconuts, Ogun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0046443371589375,0.0012173351956242,-0.0034270019633133005
+"Lakes Recessional Millet and Sorghum, Goundam, Tombouctou, Mali",2024-02-01,Mali,5,50,0.0,0.0,0.0018592574066116,0.0035967627922785,0.0017375053856669
+"Lakeshore and Riverbank Fishing Zone, Dokolo, Northern, Uganda",2024-02-01,Uganda,5,50,0.0,0.0,0.0052387512500078,0.022180962929802,0.016942211679794202
+"Lusulu, Lupane and Southern Gokwe Mixed Agriculture, Kwekwe Rural, Midlands, Zimbabwe",2024-02-01,Zimbabwe,5,50,0.0,1.0,0.0715172616584646,0.024292788786881,-0.0472244728715836
+"Mid North Simsim Maize Cassava Zone, Dokolo, Northern, Uganda",2024-02-01,Uganda,5,50,0.0,0.0,0.0052387512500078,0.022180962929802,0.016942211679794202
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Anambra, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101932497358632,0.0037472136309545,-0.0064460361049087
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Benue, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0031076062835754,-0.0071072063261457
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Delta, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0019568250788027,-0.008257987530918401
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Demsa, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0118593207990422,0.0031884004998953,-0.0086709202991469
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Edo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0026165226094406,-0.0075982900002805
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Fufore, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0097334842824317,0.002268316470234,-0.0074651678121977
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Gombi, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093788286906303,0.0036462357645636,-0.0057325929260667
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Guyuk, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0118593207990422,0.0033480512761964,-0.0085112695228458
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kogi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0026360579828429,-0.0075787546268782004
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Kwara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0039616507421836,-0.0062531618675375
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Nasarawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0089218347822004,0.0010834551648026,-0.007838379617397799
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Niger, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0031076062835754,-0.0071072063261457
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Numan, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.025108081451625,0.0064382553420913,-0.0186698261095337
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Taraba, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0102148126097211,0.0028348086112451,-0.007380003998476
+"Niger and Benue rivers flood plain rice with maize, vegetables, and livestock, Yola North, Adamawa, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101932497358632,0.0025085480596561,-0.007684701676207099
+"Nomadism and Trans-Saharan Trade, Goundam, Tombouctou, Mali",2024-02-01,Mali,5,50,0.0,0.0,0.0018592574066116,0.0035967627922785,0.0017375053856669
+"North-Central Coastal Fishing, Palma, Cabo Delgado, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.190421832289873,0.5554365474148983,0.36501471512502537
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Chibok, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1019433435792954,0.0450006648589939,-0.056942678720301496
+"North-east maize dominant with rice, cowpeas, soybeans, and groundnuts, Hawul, Borno, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0376299126881079,0.0404795308736954,0.002849618185587502
+"North-east sahelian: millet, sesame, cowpeas, and livestock, Bauchi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.011314068507176,0.0019426461834145987
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Bauchi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093714223237614,0.011314068507176,0.0019426461834145987
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kaduna, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0579067769642429,0.0341644432663587,-0.0237423336978842
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Kano, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101438621335477,0.0086426723211362,-0.001501189812411501
+"North-west and central maize dominant, with sorghum, sweet potatoes, and cowpeas, Niger, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1353921100418433,0.0402501098922571,-0.09514200014958618
+"North-west sorghum, maize and cotton with cross-border trade, Niger, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.04490527363891,0.0294580483940588,-0.015447225244851197
+"North-west sorghum, maize, soybeans, and rice, Gusau, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0231993057439654,0.0294892407946457,0.0062899350506803
+"North-west sorghum, maize, soybeans, and rice, Niger, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1353921100418433,0.0402501098922571,-0.09514200014958618
+"Northeastern Highland Forest, Palma, Cabo Delgado, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.190421832289873,0.5554365474148983,0.36501471512502537
+"Northern Cattle and Cereal Farming, Kwekwe Rural, Midlands, Zimbabwe",2024-02-01,Zimbabwe,5,50,0.0,1.0,0.1329458761860093,0.0545208524282571,-0.0784250237577522
+"Northern Highland with Mixed Cropping, Alto Molocue, Zambezia, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0028800455915514,0.0348941632845122,0.032014117692960795
+"Northern Livestock, Goundam, Tombouctou, Mali",2024-02-01,Mali,5,50,0.0,0.0,0.0018592574066116,0.0035967627922785,0.0017375053856669
+"Northern Riverine Small-scale Cultivation, Halfa Aj Jadeedah, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Northern Riverine Small-scale Cultivation, Reifi Nahr Atbara, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Not Zoned (Desert), Tchirozerine, Agadez, Niger",2024-02-01,Niger,5,50,0.0,0.0,0.0007857302974958,0.0019692576970615,0.0011835273995657
+"Ouagadougou peri-urban, Kadiogo, Centre, Burkina Faso",2024-02-01,Burkina Faso,5,50,0.0,0.0,0.0008571112201952,0.0051998925118455,0.0043427812916503
+"Ouagadougou peri-urban, Oubritenga, Plateau-Central, Burkina Faso",2024-02-01,Burkina Faso,5,50,0.0,0.0,0.0008571112201952,0.0030626936938944,0.0022055824736992
+"Rainfed Millet and Sorghum Belt, Madaoua, Tahoua, Niger",2024-02-01,Niger,5,50,0.0,0.0,0.0022356261416497,0.0174376250599508,0.0152019989183011
+"SANAGA-MBAM PLAIN: cocoa, plantain, pineapple, market gardening, cassava, yellow yams, smallstock, poultry, Mbam et Kim, Centre, Cameroon",2024-02-01,Cameroon,5,50,0.0,0.0,0.001281108228836,0.0061515509698759,0.0048704427410399
+"Sokoto millet, cowpeas, groundnuts, and livestock, Kaura-Namoda, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1054769547736021,0.0387554974441143,-0.0667214573294878
+"Sokoto millet, cowpeas, groundnuts, and livestock, Wamako, Sokoto, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0323918770371488,0.0027193513006216,-0.0296725257365272
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bakura, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1484188803590713,0.0653347342571197,-0.0830841461019516
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bungudu, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,1.0,0.2087794795429147,0.154281986050058,-0.05449749349285671
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Bursari, Yobe, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0565337747714218,0.4401629452453395,0.3836291704739177
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Gusau, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0231993057439654,0.0452606289373461,0.0220613231933807
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kafur, Katsina, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0376299126881079,0.0198606962142768,-0.0177692164738311
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kano, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101438621335477,0.0086426723211362,-0.001501189812411501
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kaura-Namoda, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1054769547736021,0.0685947053102654,-0.036882249463336694
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbe, Sokoto, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.8030707302283313,0.5103106966504867,-0.29276003357784464
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kebbi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0101438621335477,0.010356069141161,0.0002122070076132996
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Kware, Sokoto, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0858694883047396,0.0151138940587717,-0.0707555942459679
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Silame, Sokoto, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0585033923659216,0.0203754063552152,-0.0381279860107064
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Talata Mafara, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.5820437593591972,0.0813579384315252,-0.500685820927672
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tambuwal, Sokoto, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.1553476823427593,0.0698674611173074,-0.0854802212254519
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Tsafe, Zamfara, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.4331443271021145,0.1563403588918897,-0.2768039682102248
+"Sokoto-Rima-Kano riverine flood plain rice and fishing, Wamako, Sokoto, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0312294943030402,0.0059068342313277,-0.0253226600717125
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Abia, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0089218347822004,0.0009260111881638,-0.0079958235940366
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Akwa Ibom, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0114083076850449,0.003122772381347,-0.0082855353036979
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Anambra, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0014431932577589,-0.0031187404505944004
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Imo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0002986181409292,-0.0042633155674241
+"South-east cassava, cereals, and oil palm with extensive off-farm work and trade, Rivers, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0005821287407357,-0.003979804967617601
+"South-east rice dominant with cassava, yams, and oil palm, Anambra, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045619337083533,0.0015720757865375,-0.0029898579218158
+"South-east rice dominant with cassava, yams, and oil palm, Cross River, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.010780770952072,0.0049653656820431,-0.0058154052700288995
+"South-east rice dominant with cassava, yams, and oil palm, Ebonyi, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0093788286906303,0.0023825938415399,-0.0069962348490904
+"South-east rice dominant with cassava, yams, and oil palm, Enugu, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0091069368420673,0.0020736797008158,-0.007033257141251501
+"South-west cocoa with oil palm, tubers, and cereals, Ekiti, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0117581051534024,0.0014342861489203,-0.0103238190044821
+"South-west cocoa with oil palm, tubers, and cereals, Ondo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0044472480657648,0.000656682277317,-0.0037905657884477998
+"South-west cocoa with oil palm, tubers, and cereals, Osun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0044472480657648,0.0031612844715164,-0.0012859635942483998
+"South-west cocoa with oil palm, tubers, and cereals, Oyo, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0045698586929672,0.0008114482624582,-0.0037584104305089998
+"South-west rice, cassava, and cattle with cross-border trade, Ogun, Nigeria",2024-02-01,Nigeria,5,50,0.0,0.0,0.0042326774533031,0.0005311437915283,-0.0037015336617748
+"Southeast Rainfed Semi-mechanized Agriculture, Reifi Wad Elhilaiw, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Southeastern Marginal Mixed Farming Zone, Kitui Central, Kitui, Kenya",2024-02-01,Kenya,5,50,0.0,0.0,0.5312496461322722,0.2027225140793368,-0.3285271320529354
+"Southern Coastal Rishing, Manioc, and Maize, Boane, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0031555515060351,0.0089211840687843,0.005765632562749199
+"Southern Coastal Rishing, Manioc, and Maize, Cidade Da Matola, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0027655732152588,0.0079394862468713,0.0051739130316125
+"Southern Coastal Rishing, Manioc, and Maize, Cidade De Maputo, Maputo City, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0025799672659399,0.0073795823336796,0.0047996150677397
+"Southern Coastal Rishing, Manioc, and Maize, Manhiça, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0025799672659399,0.0073795823336796,0.0047996150677397
+"Southern Coastal Rishing, Manioc, and Maize, Marracuene, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0010239205615119,0.005454526138093,0.0044306055765811
+"Southern Coastal Rishing, Manioc, and Maize, Matutuine, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0010239205615119,0.005454526138093,0.0044306055765811
+"Southern Highland Cattle and Mixed Cropping, Boane, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0031555515060351,0.0089211840687843,0.005765632562749199
+"Southern Highland Cattle and Mixed Cropping, Magude, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,1.0,0.0031072039418988,0.0065135085248192,0.0034063045829203996
+"Southern Highland Cattle and Mixed Cropping, Matutuine, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0010239205615119,0.005454526138093,0.0044306055765811
+"Southern Highland Cattle and Mixed Cropping, Moamba, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0010239205615119,0.0052010287077533,0.004177108146241401
+"Southern Highland Cattle and Mixed Cropping, Namaacha, Maputo, Mozambique",2024-02-01,Mozambique,5,50,0.0,0.0,0.0010239205615119,0.0048161367707781,0.0037922162092662
+"Southern Highlands, Gitega, Burundi",2024-02-01,Burundi,5,50,0.0,0.0,0.0005752110886132,0.0043335656568347,0.0037583545682214996
+"Southern Irrigated Cash Crops, Madaoua, Tahoua, Niger",2024-02-01,Niger,5,50,0.0,0.0,0.0022356261416497,0.0174376250599508,0.0152019989183011
+"Southern Riverine Small/Medium-scale Cultivation, Madeinat Kassala, Kassala, Sudan",2024-02-01,Sudan,5,50,0.0,,0.0065394976973558,0.262895816943105,0.2563563192457492
+"Tenta, South Wollo, Amhara, Ethiopia",2024-02-01,Ethiopia,5,50,0.0,0.0,0.4248258195126304,0.1069893445242601,-0.3178364749883703
+"Transhumant and Nomad Pastoralism, Tchirozerine, Agadez, Niger",2024-02-01,Niger,5,50,0.0,0.0,0.0007857302974958,0.0019692576970615,0.0011835273995657
+"Urban, Chitungwiza, Harare, Zimbabwe",2024-02-01,Zimbabwe,5,50,0.0,1.0,0.004738789358907,0.0036662344803813,-0.0010725548785257
+"Urban, Epworth, Harare, Zimbabwe",2024-02-01,Zimbabwe,5,50,0.0,1.0,0.014247475014416,0.0054222714348125,-0.0088252035796035
+"Urban, Harare Urban, Harare, Zimbabwe",2024-02-01,Zimbabwe,5,50,0.0,1.0,0.014247475014416,0.0054222714348125,-0.0088252035796035
+"Urban, Kwekwe Urban, Midlands, Zimbabwe",2024-02-01,Zimbabwe,5,50,0.0,1.0,0.0715172616584646,0.024292788786881,-0.0472244728715836

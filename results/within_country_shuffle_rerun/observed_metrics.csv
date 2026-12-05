@@ -1,2 +1,0 @@
-ar_overall_pr_auc,news_overall_pr_auc,observed_overall_delta,ar_onset_pr_auc,news_onset_pr_auc,observed_onset_delta,n_out_of_sample,n_onset_subset,n_true_onsets
-0.8274485078631322,0.8682947400614255,0.04084623219829331,0.2397075176805179,0.3336115858986545,0.09390406821813657,2148,1590,176

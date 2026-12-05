@@ -1,5 +1,0 @@
-category,total,available,excluded,coverage_pct
-Both detected,13,13,0,100.0
-Both missed,146,123,23,84.24657534246575
-Harmed,4,4,0,100.0
-Rescued,13,12,1,92.3076923076923

@@ -1,6 +1,7 @@
 # Reproduction repository
 
-Reproduction repository for the study of online news signals and food-crisis onset prediction.
+Reproduction materials for the study of online news signals
+and food-crisis onset prediction.
 
 ## Installation
 
@@ -8,83 +9,147 @@ Python 3.11 is recommended.
 
     pip install -r requirements.txt
 
+Run all scripts and notebooks from the repository root.
+
 ## Repository structure
 
-- `data/`: modelling dataset, monthly GDELT features, IPC features and district filtering information.
-- `data_preparation/`: original dataset construction and preprocessing scripts.
-- `results/`: trained models, saved predictions, evaluation metrics, SHAP values and permutation results.
-- `results/temporal_audit/`: results and predictions from the temporal protocol audit.
-- `exports/`: tables, numerical results and figures used in the manuscript.
+- `data/`: prepared IPC and GDELT datasets.
+- `data_preparation/`: upstream dataset construction scripts.
+- `train_models.py`: temporal fold preparation and model training.
+- `results/minimal_temporal_correction/`: experimental outputs,
+  trained models, predictions, tables and figures.
+- `RESULTS_GUIDE.md`: guide to experimental outputs.
 
-## Analysis
+## Analysis notebooks
 
-| File | Description |
+| Notebook | Description |
 |---|---|
-| `01_train_models.py` | Rolling-window model training |
-| `00_Model_Evaluation_Numbered.ipynb` | Model evaluation, sample statistics, robustness checks and figures |
-| `01_SHAP_Analysis.ipynb` | SHAP analysis of onset predictions |
-| `03_within_country_permutation.ipynb` | Within-country and IPC-period permutation experiment |
-| `04_Temporal_Protocol_Audit.ipynb` | Temporal leakage checks and alternative evaluation protocols |
-| `Temporal_Protocol_Audit_Report.pdf` | Summary of preliminary findings for Tasks 1–3 |
+| `01_Data_and_Coverage_Analysis.ipynb` | Dataset checks, temporal protocol and coverage sensitivity |
+| `02_Model_Evaluation.ipynb` | Model performance, onset prediction and fixed-budget evaluation |
+| `03_Geographic_and_Permutation_Analysis.ipynb` | Global and within-country permutation experiments |
+| `04_Robustness_Analysis.ipynb` | Cluster bootstrap and country/period exclusion analyses |
+| `05_National_vs_Local_Analysis.ipynb` | Comparison of national and district-level news features |
+| `06_SHAP_and_Observation_Analysis.ipynb` | Observation-level predictions, thematic composition and SHAP |
+| `07_Publication_Figures.ipynb` | Publication-ready figures, prioritising robustness and permutation analyses |
+
+## Temporal evaluation protocol
+
+The final experiments use:
+
+- Five temporal folds, from October 2022 to February 2024.
+- An eight-month prediction horizon.
+- A 20-month training window, with inclusive endpoints.
+- A 12-month gap between the latest training predictor
+  period and the forecast issue date.
+- News features from the previous completed four-month period.
+- Spatial IPC features lagged by four months.
+- Historical news coverage filtering performed separately
+  for each fold.
+- News standardisation based on fold-specific historical data.
+- Identical training and evaluation samples for matched
+  model comparisons.
+
+Coverage thresholds of 0, 10, 25, 50 and 75 articles
+per month are evaluated.
+
+Threshold 50 is used for the detailed analyses.
+This threshold was selected through exploratory sensitivity
+analysis and should not be interpreted as independently validated.
+
+## Reproduction workflow
+
+### Using saved results
+
+The repository contains saved predictions, trained models
+and experimental outputs.
+
+Run the analysis notebooks in numerical order.
+
+Notebooks 04, 05 and 06 use saved results by default.
+Keep `RECOMPUTE = False` to avoid unnecessary recomputation.
+
+Notebook 03 supports resuming completed permutation experiments.
+Existing replicate files should be retained when reviewing
+the saved results.
+
+### Regenerating experimental results
+
+1. Run baseline model training:
+
+       python train_models.py
+
+2. Run notebooks 01 and 02 for dataset checks and evaluation.
+3. Run notebook 03 for the geographic permutation experiments.
+   A fresh experiment requires 200 repetitions per scheme
+   across five temporal folds.
+4. Set `RECOMPUTE = True` in notebook 04 to regenerate
+   robustness results.
+5. Set `RECOMPUTE = True` in notebook 05 to reconstruct
+   national features and retrain the additional models.
+6. Set `RECOMPUTE = True` in notebook 06 to regenerate
+   observation-level exports and SHAP values using saved models.
+
+Recomputation may overwrite existing result files.
+Back up the outputs before starting a fresh experiment.
+
+## Experimental outputs
+
+All final experimental outputs are stored under:
+
+`results/minimal_temporal_correction/`
+
+The main threshold-50 evaluation contains:
+
+- 1,463 evaluated observations.
+- 1,067 evaluated onset-eligible observations.
+- 99 observed crisis onsets.
+
+See `RESULTS_GUIDE.md` for individual files and their purposes.
 
 ## Dataset construction
 
-The original preprocessing scripts are available in `data_preparation/`.
+The main inputs for the final modelling pipeline are:
 
-| File | Description |
-|---|---|
-| `01_prepare_ipc_reference.py` | IPC reference data preparation |
-| `02a_stage2_aggregate_articles_monthly.py` | Monthly article and thematic aggregation |
-| `03a_stage2_aggregate_locations_monthly.py` | Geographic matching and monthly location aggregation |
-| `04a_stage2_create_ml_dataset.py` | Construction of the monthly dataset |
-| `build_dataset.py` | Construction of the final modelling dataset |
-| `extend_stage1_with_2020.py` | Extension of the IPC feature dataset with 2020 observations |
+- `data/stage1_features.parquet`
+- `data/ml_dataset_monthly.parquet`
 
-Additional scripts for downloading, extracting and processing 2020 GDELT data are included in the same directory.
+Original upstream preprocessing scripts are retained in
+`data_preparation/` for reference.
 
-The original construction of the spatial weights still requires further verification.
+The modelling experiments use prepared datasets and do not
+require downloading the complete raw GDELT archive.
 
-## Reproduction
+## Reproduction status and limitations
 
-Run the original training script from the repository root:
+- The final geographic permutation experiments have been
+  rerun, reproducing the reported summary statistics.
+- The original construction of spatial weights and geographic
+  matching requires further verification.
+- Actual IPC publication delays cannot be independently
+  established from the available reporting-date fields.
+- Upstream preprocessing paths and dependencies have not
+  been fully verified.
+- A complete fresh execution of all experiments following
+  the final repository reorganisation has not yet been verified.
+- Data redistribution permissions require confirmation.
 
-    python 01_train_models.py
 
-The trained models and predictions are saved in `results/window_2yr/`.
+## Additional documentation
 
-The evaluation and SHAP notebooks can also be run using the saved model outputs.
+- [RESULTS_GUIDE.md](RESULTS_GUIDE.md): detailed guide to
+  saved experimental outputs and source data for figures.
+- [FINAL_EXPERIMENTAL_REPORT.md](FINAL_EXPERIMENTAL_REPORT.md):
+  methodology, experimental findings and limitations.
 
-The within-country permutation notebook reproduces the 200-permutation robustness experiment.
+## Publication figures
 
-## Temporal protocol audit
+Notebook `07_Publication_Figures.ipynb` generates editable
+publication figures directly from saved experimental results.
 
-The notebook `04_Temporal_Protocol_Audit.ipynb` investigates potential temporal leakage and evaluates alternative temporal protocols:
+Robustness checks, permutation distributions and bootstrap
+confidence intervals are presented first.
 
-- A 12-month gap between the latest training observation and the test observation.
-- News features from the previous completed four-month period.
-- Spatial IPC features from the previous period.
-- Historical news coverage filtering of test observations.
+Figures are exported as vector PDFs to
+`results/publication_figures/`.
 
-The notebook also checks IPC assessment dates and the construction of the eight-month target.
-
-The additional IPC dataset required for these checks is available in `data/stage1_features.parquet`.
-
-Run the notebook from the repository root. Set `RERUN = True` to retrain the models, or `RERUN = False` to use the saved results where available.
-
-The new experimental outputs are saved separately in `results/temporal_audit/`.
-
-The findings are summarised in `Temporal_Protocol_Audit_Report.pdf`.
-
-These results are preliminary. The final temporal protocol, IPC predictor availability and coverage filtering still need to be agreed upon before updating the remaining analyses.
-
-## Reproduction notes
-
-The original geographic permutation gains were transferred from the previous project. They are available in `exports/01_geographic_permutation_gains.csv`.
-
-The corresponding figure was regenerated using these saved results. The original geographic permutation experiment has not been rerun in this repository. Its implementation still needs to be adapted to the current project structure.
-
-The original evaluation, SHAP and permutation results have been retained separately from the temporal audit results.
-
-The upstream preprocessing scripts have been included for reference, but their paths and dependencies still need to be checked.
-
-A complete end-to-end execution after the final repository reorganisation has not yet been verified.
+No model training is required.

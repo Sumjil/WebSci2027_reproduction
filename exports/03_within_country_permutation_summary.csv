@@ -1,2 +1,0 @@
-n_permutations,n_null_at_or_above_observed,empirical_p_value,observed_percentile_of_null,null_mean,null_median,null_q025,null_q975,observed_delta,mean_proportion_test_rows_changed,mean_proportion_onset_rows_changed
-200,12,0.06467661691542288,94.0,0.04134471782070444,0.04059793727768363,-0.007646601887896741,0.10946613921829138,0.09390406821813657,0.8633705772811918,0.8726918238993712

@@ -1,7 +1,0 @@
-,observed_months,observed_months,observed_months,mean_monthly_records,mean_monthly_records,mean_monthly_records,median_monthly_records,median_monthly_records,median_monthly_records
-,count,mean,median,count,mean,median,count,mean,median
-category,,,,,,,,,
-Both detected,13,48.0,48.0,13,122.11057692307692,81.625,13,93.3076923076923,56.0
-Both missed,146,41.45205479452055,48.0,146,693.880528504374,169.0625,146,580.8287671232877,168.25
-Harmed,4,48.0,48.0,4,468.890625,523.6041666666666,4,432.0,485.0
-Rescued,13,43.53846153846154,48.0,13,132.27321744347609,107.79166666666667,13,111.76923076923077,88.0
